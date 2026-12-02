@@ -25,7 +25,7 @@ objetos_amaldizuados = {
         "id": 1000,
         "nome": "sofááááááá",
         "sala": "Sala de Estar",
-        "descricao": "veja o que tem!",
+        "descricao": "veja o que tem em cima! mas que sofá frágil...",
     }
 }
 
@@ -40,7 +40,7 @@ objetos_inventarium = {
 
     5: {
         "id": 5,
-        "nome": "isqueiro",
+        "nome": "Chave de fenda",
         "descricao": "Uma chave de fenda enferrujada. talvez possa ser útil para consertar algo.",
         "sala": "Sala de Estar",
         "coletavel": True
@@ -81,7 +81,7 @@ objetos_inventarium = {
 
     10: {
         "nome": "tesoura",
-        "descrição": "afiada...",
+        "descricao": "afiada...",
         "sala": "Sala de Estar",
         "id": 10,
         "coletavel": True
@@ -89,10 +89,71 @@ objetos_inventarium = {
 
     11: {
         "nome": "chave estranha",
-        "descrição": "que formato estranho... ",
+        "descricao": "que formato estranho... ",
         "sala": "Sala de Estar",
         "id": 11,
+        "coletavel": True
+    },
+    
+    12: {
+        "nome": "corda",
+        "descricao": "uma corda longa e resistente.",
+        "sala": "Sala de Estar",
+        "id": 12,
+        "coletavel": True
+    },
+
+    13: {
+        "nome": "gaveta da cozinha",
+        "descricao": "uma fechadura diferenciada",
+        "sala": "Cozinha",
+        "id": 13,
+        "coletavel": False
+    },
+
+    14: {
+        "nome": "faca",
+        "descricao": "uma faca afiada.",
+        "sala": "Cozinha",
+        "id": 14,
+        "coletavel": True
+    },
+
+    15: {
+        "nome": "crucifixo",
+        "descricao": "afasta todos os males, até o diabo de uma gravura.",
+        "sala": "Cozinha",
+        "id": 15,
+        "coletavel": True
+    },
+
+    16: {
+        "nome": "Novril",
+        "descricao": "uma droga que ajuda a não sentir dor sobre machucados intensos, porém... codeína.",
+        "sala": "Banheiro",
+        "id": 16,
         "coletavel": True
     }
 }
 
+
+regras_interação = {
+    (9, 8): {
+        "resultado": "Você colocou o ponteiro no relógio e ele começou a funcionar novamente!",
+    },
+
+    (11, 13): {
+        "resultado": "Você usou a chave estranha na gaveta da cozinha e ela se abriu!",
+    },
+
+    (6, 1): {
+        "resultado": "Você usou o isqueiro na gravura. Agora, está a mais um passo de conseguir sair.",
+    },
+    
+    (15, 2): {
+        "resultado": "Ao apontar o crucifixo para o quadro, um arrepio percorre seu corpo, mas você parece mais seguro. Eis que o quadro se desfaz em cinzaas.",
+    }
+
+
+
+}
