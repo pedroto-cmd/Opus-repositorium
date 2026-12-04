@@ -1,10 +1,12 @@
 #programação dos objetos pistas etc
-objetos_amaldizuados = {
+objetos= {
     1: {
         "id": 1,
         "nome": "Quadro1",
         "sala": "Sala de Estar",
         "descricao": "Um quadro antigo",
+        "queimado": False
+
     },
 
     2: {
@@ -12,12 +14,13 @@ objetos_amaldizuados = {
         "nome": "Quadro2",
         "sala": "Sala de Jantar",
         "descricao": "Um quadro esquisito",
+        "dilacerado": False
     },
 
     3: {
         "id": 3,
         "nome": "Quadro3",
-        "sala": "banheiro",
+        "sala": "Banheiro",
         "descricao": "Um quadro amaldiçoado",
     },
 
@@ -26,10 +29,8 @@ objetos_amaldizuados = {
         "nome": "sofááááááá",
         "sala": "Sala de Estar",
         "descricao": "veja o que tem em cima! mas que sofá frágil...",
-    }
-}
+    },
 
-objetos_inventarium = {
     4: {
         "id": 4,
         "nome": "Chave inglesa",
@@ -49,7 +50,7 @@ objetos_inventarium = {
     6:{
         "nome": "isqueiro",
         "descricao": "APENAS QUEIME O QUE LHE IMPEDE DE SAIR.",
-        "sala": "sala de estar",
+        "sala": "Sala de estar",
         "id": 6,
         "coletavel": True
     },
@@ -68,7 +69,8 @@ objetos_inventarium = {
         "descricao": "Um relógio antigo, o ponteiro não se move, a não ser que você consiga consertá-lo.",
         "sala": "Sala de Estar",
         "id": 8,
-        "coletavel": True
+        "coletavel": True,
+        "consertado": False
     },
 
     9: {
@@ -104,11 +106,12 @@ objetos_inventarium = {
     },
 
     13: {
-        "nome": "gaveta da cozinha",
+        "nome": "gaveta da Cozinha",
         "descricao": "uma fechadura diferenciada",
         "sala": "Cozinha",
         "id": 13,
-        "coletavel": False
+        "coletavel": False,
+        "aberta": False
     },
 
     14: {
@@ -116,7 +119,8 @@ objetos_inventarium = {
         "descricao": "uma faca afiada.",
         "sala": "Cozinha",
         "id": 14,
-        "coletavel": True
+        "coletavel": True,
+        "dentro_de": 13
     },
 
     15: {
@@ -143,7 +147,7 @@ regras_interação = {
     },
 
     (11, 13): {
-        "resultado": "Você usou a chave estranha na gaveta da cozinha e ela se abriu!",
+        "resultado": "Você usou a chave estranha na gaveta da Cozinha e ela se abriu!",
     },
 
     (6, 1): {

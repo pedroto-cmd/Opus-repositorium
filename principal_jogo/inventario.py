@@ -1,4 +1,6 @@
 #para o inventário
+inventario= []
+
 def add_item_inventario(inventario, id_item):
     if id_item not in inventario:
         inventario.append(id_item)
@@ -8,7 +10,7 @@ def add_item_inventario(inventario, id_item):
 
 
 #vai criar a função que pega o id do item 1 e do item 2. verifica se está em regras_interacoes, se sim, interage e destroi o item. else: nada acontece.
-def interacoes(id_item, item_alvo):
+def interacoes(id_item, item_alvo, objetos):
     if id_item not in inventario:
         print(f"Você não possui este item no inventário.")
         return False
