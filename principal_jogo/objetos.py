@@ -112,7 +112,7 @@ objetos= {
         "descricao": "uma faca afiada.",
         "sala": "Cozinha",
         "coletavel": True,
-        "dentro_de": 13
+        "dentro_de": 1113
     },
 
     15: {
@@ -138,13 +138,12 @@ objetos= {
         "coletavel": False
         },
 
-    1113 {
+    1113: {
         "nome": "gaveta da cozinha aberta",
         "descrição": "o interior da gaveta é estranho",
         "sala": "Cozinha",
-        "coletavel": True
+        "coletavel": False
     },
-
 }
 
 
