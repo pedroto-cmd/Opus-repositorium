@@ -1,4 +1,5 @@
 #programação dos objetos pistas etc
+
 objetos= {
     1: {
         "id": 1,
