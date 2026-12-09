@@ -1,3 +1,4 @@
+#<<<<<<< HEAD
 #testes:
 import jogo.py
 while inicio == True:
@@ -15,5 +16,8 @@ def sim():
     print("Ola")
 
 sim()
+
+#=======
+#anotação:
 
 

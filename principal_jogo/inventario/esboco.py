@@ -1,4 +1,3 @@
-#para o inventário
 inventario= []
 
 def add_item_inventario(inventario, id_item):

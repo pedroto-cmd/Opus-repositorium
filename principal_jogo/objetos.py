@@ -1,7 +1,7 @@
 #programação dos objetos pistas etc
+
 objetos= {
     1: {
-        "id": 1,
         "nome": "Quadro1",
         "sala": "Sala de Estar",
         "descricao": "Um quadro antigo",
@@ -10,7 +10,6 @@ objetos= {
     },
 
     2: {
-        "id": 2,
         "nome": "Quadro2",
         "sala": "Sala de Jantar",
         "descricao": "Um quadro esquisito",
@@ -18,22 +17,18 @@ objetos= {
     },
 
     3: {
-        "id": 3,
         "nome": "Quadro3",
         "sala": "Banheiro",
         "descricao": "Um quadro amaldiçoado",
     },
 
     1000: {
-        "id": 1000,
         "nome": "sofááááááá",
         "sala": "Sala de Estar",
         "descricao": "veja o que tem em cima! mas que sofá frágil...",
     },
 
     4: {
-        "id": 4,
-        "disponivel": True,
         "nome": "Chave inglesa",
         "descricao": "Uma chave inglesa enferrujada.",
         "sala": "Sala de Estar",
@@ -64,8 +59,8 @@ objetos= {
         "sala": "Sala de Estar",
         "id": 7,
         "disponivel": True,
+        "coletavel": True,
         "lerarq1": False,
-        "coletavel": True
     },
 
     8: {
@@ -132,7 +127,7 @@ objetos= {
         "id": 14,
         "disponivel": True,
         "coletavel": True,
-        "dentro_de": 13
+        "dentro_de": 1113
     },
 
     15: {
@@ -151,7 +146,23 @@ objetos= {
         "id": 16,
         "disponivel": True,
         "coletavel": True
-    }
+    },
+
+#objetos criados:
+
+    98: {
+        "nome": "relogio com ponteiro",
+        "descrição": "tic! tac!",
+        "sala": "Sala de Estar",
+        "coletavel": False
+        },
+
+    1113: {
+        "nome": "gaveta da cozinha aberta",
+        "descrição": "o interior da gaveta é estranho",
+        "sala": "Cozinha",
+        "coletavel": False
+    },
 }
 
 
