@@ -1,7 +1,7 @@
 #programação dos objetos pistas etc
+
 objetos= {
     1: {
-        "id": 1,
         "nome": "Quadro1",
         "sala": "Sala de Estar",
         "descricao": "Um quadro antigo",
@@ -10,7 +10,6 @@ objetos= {
     },
 
     2: {
-        "id": 2,
         "nome": "Quadro2",
         "sala": "Sala de Jantar",
         "descricao": "Um quadro esquisito",
@@ -18,21 +17,18 @@ objetos= {
     },
 
     3: {
-        "id": 3,
         "nome": "Quadro3",
         "sala": "Banheiro",
         "descricao": "Um quadro amaldiçoado",
     },
 
     1000: {
-        "id": 1000,
         "nome": "sofááááááá",
         "sala": "Sala de Estar",
         "descricao": "veja o que tem em cima! mas que sofá frágil...",
     },
 
     4: {
-        "id": 4,
         "nome": "Chave inglesa",
         "descricao": "Uma chave inglesa enferrujada.",
         "sala": "Sala de Estar",
@@ -40,7 +36,6 @@ objetos= {
     },
 
     5: {
-        "id": 5,
         "nome": "Chave de fenda",
         "descricao": "Uma chave de fenda enferrujada. talvez possa ser útil para consertar algo.",
         "sala": "Sala de Estar",
@@ -51,7 +46,6 @@ objetos= {
         "nome": "isqueiro",
         "descricao": "APENAS QUEIME O QUE LHE IMPEDE DE SAIR.",
         "sala": "Sala de estar",
-        "id": 6,
         "coletavel": True
     },
 
@@ -59,16 +53,14 @@ objetos= {
         "nome": "arquivos",
         "descricao": "informações confidenciais? Jornal? ou um passado? Que importa... Mas talvez seja bom ler ",
         "sala": "Sala de Estar",
-        "id": 7,
+        "coletavel": True,
         "lerarq1": False,
-        "coletavel": True
     },
 
     8: {
         "nome": "relógio",
         "descricao": "Um relógio antigo, o ponteiro não se move, a não ser que você consiga consertá-lo.",
         "sala": "Sala de Estar",
-        "id": 8,
         "coletavel": True,
         "consertado": False
     },
@@ -77,7 +69,6 @@ objetos= {
         "nome": "ponteiro",
         "descricao": "um ponteiro",
         "sala": "Sala de Estar",
-        "id": 9,
         "coletavel": True
     },
 
@@ -85,7 +76,6 @@ objetos= {
         "nome": "tesoura",
         "descricao": "afiada...",
         "sala": "Sala de Estar",
-        "id": 10,
         "coletavel": True
     },
 
@@ -93,7 +83,6 @@ objetos= {
         "nome": "chave estranha",
         "descricao": "que formato estranho... ",
         "sala": "Sala de Estar",
-        "id": 11,
         "coletavel": True
     },
     
@@ -101,7 +90,6 @@ objetos= {
         "nome": "corda",
         "descricao": "uma corda longa e resistente.",
         "sala": "Sala de Estar",
-        "id": 12,
         "coletavel": True
     },
 
@@ -109,7 +97,6 @@ objetos= {
         "nome": "gaveta da Cozinha",
         "descricao": "uma fechadura diferenciada",
         "sala": "Cozinha",
-        "id": 13,
         "coletavel": False,
         "aberta": False
     },
@@ -118,16 +105,14 @@ objetos= {
         "nome": "faca",
         "descricao": "uma faca afiada.",
         "sala": "Cozinha",
-        "id": 14,
         "coletavel": True,
-        "dentro_de": 13
+        "dentro_de": 1113
     },
 
     15: {
         "nome": "crucifixo",
         "descricao": "afasta todos os males, até o diabo de uma gravura.",
         "sala": "Cozinha",
-        "id": 15,
         "coletavel": True
     },
 
@@ -135,9 +120,24 @@ objetos= {
         "nome": "Novril",
         "descricao": "uma droga que ajuda a não sentir dor sobre machucados intensos, porém... codeína.",
         "sala": "Banheiro",
-        "id": 16,
         "coletavel": True
-    }
+    },
+
+#objetos criados:
+
+    98: {
+        "nome": "relogio com ponteiro",
+        "descrição": "tic! tac!",
+        "sala": "Sala de Estar",
+        "coletavel": False
+        },
+
+    1113: {
+        "nome": "gaveta da cozinha aberta",
+        "descrição": "o interior da gaveta é estranho",
+        "sala": "Cozinha",
+        "coletavel": False
+    },
 }
 
 
