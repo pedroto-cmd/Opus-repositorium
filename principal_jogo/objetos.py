@@ -2,7 +2,6 @@
 
 objetos= {
     1: {
-        "id": 1,
         "nome": "Quadro1",
         "sala": "Sala de Estar",
         "descricao": "Um quadro antigo",
@@ -11,7 +10,6 @@ objetos= {
     },
 
     2: {
-        "id": 2,
         "nome": "Quadro2",
         "sala": "Sala de Jantar",
         "descricao": "Um quadro esquisito",
@@ -19,21 +17,18 @@ objetos= {
     },
 
     3: {
-        "id": 3,
         "nome": "Quadro3",
         "sala": "Banheiro",
         "descricao": "Um quadro amaldiçoado",
     },
 
     1000: {
-        "id": 1000,
         "nome": "sofááááááá",
         "sala": "Sala de Estar",
         "descricao": "veja o que tem em cima! mas que sofá frágil...",
     },
 
     4: {
-        "id": 4,
         "nome": "Chave inglesa",
         "descricao": "Uma chave inglesa enferrujada.",
         "sala": "Sala de Estar",
@@ -41,7 +36,6 @@ objetos= {
     },
 
     5: {
-        "id": 5,
         "nome": "Chave de fenda",
         "descricao": "Uma chave de fenda enferrujada. talvez possa ser útil para consertar algo.",
         "sala": "Sala de Estar",
@@ -59,8 +53,8 @@ objetos= {
         "nome": "arquivos",
         "descricao": "informações confidenciais? Jornal? ou um passado? Que importa... Mas talvez seja bom ler ",
         "sala": "Sala de Estar",
+        "coletavel": True,
         "lerarq1": False,
-        "coletavel": True
     },
 
     8: {

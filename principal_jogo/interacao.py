@@ -1,9 +1,12 @@
+import objetos
+
 # iu = item utilizado
 # id = id
 
 def interacao(iu, id):
-    if iu == 9 and id == 8:
+    if iu == 1[0] and id == 8[0]:
         
+
 
 
 
