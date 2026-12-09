@@ -2,50 +2,50 @@
 
 objetos= {
     1: {
-        "nome": "Quadro1",
-        "sala": "Sala de Estar",
-        "descricao": "Um quadro antigo",
+        "nome": "Quadro_jovem",
+        "sala": "quarto",
+        "descricao": "Um quadro muito antigo do jovem pintor",
         "queimado": False
 
     },
 
     2: {
-        "nome": "Quadro2",
+        "nome": "Quadro_velho",
         "sala": "Sala de Jantar",
-        "descricao": "Um quadro esquisito",
+        "descricao": "Um quadro esquisito do pintor velho",
         "dilacerado": False
     },
 
     3: {
-        "nome": "Quadro3",
-        "sala": "Banheiro",
-        "descricao": "Um quadro amaldiçoado",
+        "nome": "Quadro_diabo",
+        "sala": "estudio",
+        "descricao": "Um quadro amaldiçoado do diabo, ele le da calafrios",
     },
 
-    1000: {
+    1000: {    #????/
         "nome": "sofááááááá",
         "sala": "Sala de Estar",
         "descricao": "veja o que tem em cima! mas que sofá frágil...",
     },
 
     4: {
-        "nome": "Chave inglesa",
-        "descricao": "Uma chave inglesa enferrujada.",
-        "sala": "Sala de Estar",
+        "nome": "cruxifixo",
+        "descricao": "Um cruxifixo divino",
+        "sala": "sala de jantar",
         "coletavel": True
     },
 
     5: {
-        "nome": "Chave de fenda",
-        "descricao": "Uma chave de fenda enferrujada. talvez possa ser útil para consertar algo.",
-        "sala": "Sala de Estar",
+        "nome": "boneco",
+        "descricao": "Um boneco assustador que lhe da singelos calafrios",
+        "sala": "quarto",
         "coletavel": True
     },
 
     6:{
         "nome": "isqueiro",
         "descricao": "APENAS QUEIME O QUE LHE IMPEDE DE SAIR.",
-        "sala": "Sala de estar",
+        "sala": "estudio",
         "coletavel": True
     },
 

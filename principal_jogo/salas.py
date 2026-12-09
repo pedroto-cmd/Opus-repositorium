@@ -1,4 +1,5 @@
 #Gerencia os quatro cenários e suas transições
+import investigação
 salas = [
     "sala_estar",
     "estudio",
@@ -10,29 +11,33 @@ sala_atual = 0
 
 #O while True e o que faz o jogo rodar sem fim, o if as opções nepay
 while True:
-    print("Voce esta no comodo sala de estar \nDeseja ir para qual comodo?" )
+
 
     if sala_atual == 0:
-        print("1 - Ir para o estudio")
-        print("2 - Ir para a sala de jantar")
-        print("3 - Ir para o quarto")
+        print("Voce esta no comodo sala de estar \nDeseja ir para qual comodo? \n 1 - Ir para o estudio \n 2 - Ir para a sala de jantar \n 3 - Ir para o quarto")
 #escolher o andar por numero ne pay
-        andar = input("Escolha qual quer ir: ")
+        acao = input("Escolha qual quer ir: ")
 
-        if andar == "1":
+        if acao == "1":
             sala_atual = 1
             print("Voce entrou no estudio")
-        elif andar == "2":
+        elif acao == "2":
             sala_atual = 2
             print("Voce entrou na sala de jantar")
-        elif andar == "3":
+        elif acao == "3":
             sala_atual = 3
-            print("Voce entrou no quarto")
-        andar = input("Deseja voltar? (Se sim, digite SIM): ")
+    else:
+        print("Voce entrou no quarto, o que deseja fazer?\n 1-Voltar \n 2-Investigar")
+        acao = input("O que ira fazer? ")
 #agora, voce sempre tera ao menos uma opção, interagir com voltar ne pay
-        if andar == "SIM":
+        if acao == "1":
             sala_atual = 0
             print("Voce voltou para a sala principal")
+        elif acao == "2":
+            investigação.investigar(sala_atual)
+
+
+
     
 
 
