@@ -33,6 +33,7 @@ objetos= {
 
     4: {
         "id": 4,
+        "disponivel": True,
         "nome": "Chave inglesa",
         "descricao": "Uma chave inglesa enferrujada.",
         "sala": "Sala de Estar",
@@ -41,6 +42,7 @@ objetos= {
 
     5: {
         "id": 5,
+        "disponivel": True,
         "nome": "Chave de fenda",
         "descricao": "Uma chave de fenda enferrujada. talvez possa ser útil para consertar algo.",
         "sala": "Sala de Estar",
@@ -52,6 +54,7 @@ objetos= {
         "descricao": "APENAS QUEIME O QUE LHE IMPEDE DE SAIR.",
         "sala": "Sala de estar",
         "id": 6,
+        "disponivel": True,
         "coletavel": True
     },
 
@@ -60,6 +63,7 @@ objetos= {
         "descricao": "informações confidenciais? Jornal? ou um passado? Que importa... Mas talvez seja bom ler ",
         "sala": "Sala de Estar",
         "id": 7,
+        "disponivel": True,
         "lerarq1": False,
         "coletavel": True
     },
@@ -69,8 +73,10 @@ objetos= {
         "descricao": "Um relógio antigo, o ponteiro não se move, a não ser que você consiga consertá-lo.",
         "sala": "Sala de Estar",
         "id": 8,
+        "disponivel": True,
         "coletavel": True,
-        "consertado": False
+        "consertado": False,
+        "hora": none
     },
 
     9: {
@@ -78,6 +84,7 @@ objetos= {
         "descricao": "um ponteiro",
         "sala": "Sala de Estar",
         "id": 9,
+        "disponivel": True,
         "coletavel": True
     },
 
@@ -86,6 +93,7 @@ objetos= {
         "descricao": "afiada...",
         "sala": "Sala de Estar",
         "id": 10,
+        "disponivel": True,
         "coletavel": True
     },
 
@@ -94,6 +102,7 @@ objetos= {
         "descricao": "que formato estranho... ",
         "sala": "Sala de Estar",
         "id": 11,
+        "disponivel": True,
         "coletavel": True
     },
     
@@ -102,6 +111,7 @@ objetos= {
         "descricao": "uma corda longa e resistente.",
         "sala": "Sala de Estar",
         "id": 12,
+        "disponivel": True,
         "coletavel": True
     },
 
@@ -110,6 +120,7 @@ objetos= {
         "descricao": "uma fechadura diferenciada",
         "sala": "Cozinha",
         "id": 13,
+        "disponivel": True,
         "coletavel": False,
         "aberta": False
     },
@@ -119,6 +130,7 @@ objetos= {
         "descricao": "uma faca afiada.",
         "sala": "Cozinha",
         "id": 14,
+        "disponivel": True,
         "coletavel": True,
         "dentro_de": 13
     },
@@ -128,6 +140,7 @@ objetos= {
         "descricao": "afasta todos os males, até o diabo de uma gravura.",
         "sala": "Cozinha",
         "id": 15,
+        "disponivel": True,
         "coletavel": True
     },
 
@@ -136,6 +149,7 @@ objetos= {
         "descricao": "uma droga que ajuda a não sentir dor sobre machucados intensos, porém... codeína.",
         "sala": "Banheiro",
         "id": 16,
+        "disponivel": True,
         "coletavel": True
     }
 }
@@ -144,6 +158,7 @@ objetos= {
 regras_interação = {
     (9, 8): {
         "resultado": "Você colocou o ponteiro no relógio e ele começou a funcionar novamente!",
+
     },
 
     (11, 13): {
@@ -157,7 +172,4 @@ regras_interação = {
     (15, 2): {
         "resultado": "Ao apontar o crucifixo para o quadro, um arrepio percorre seu corpo, mas você parece mais seguro. Eis que o quadro se desfaz em cinzaas.",
     }
-
-
-
 }
