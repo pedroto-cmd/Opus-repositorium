@@ -1,2 +1,1 @@
 #para o inventário
-

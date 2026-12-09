@@ -52,7 +52,6 @@ objetos= {
         "nome": "isqueiro",
         "descricao": "APENAS QUEIME O QUE LHE IMPEDE DE SAIR.",
         "sala": "Sala de estar",
-        "id": 6,
         "coletavel": True
     },
 
@@ -60,7 +59,6 @@ objetos= {
         "nome": "arquivos",
         "descricao": "informações confidenciais? Jornal? ou um passado? Que importa... Mas talvez seja bom ler ",
         "sala": "Sala de Estar",
-        "id": 7,
         "lerarq1": False,
         "coletavel": True
     },
@@ -69,7 +67,6 @@ objetos= {
         "nome": "relógio",
         "descricao": "Um relógio antigo, o ponteiro não se move, a não ser que você consiga consertá-lo.",
         "sala": "Sala de Estar",
-        "id": 8,
         "coletavel": True,
         "consertado": False
     },
@@ -78,7 +75,6 @@ objetos= {
         "nome": "ponteiro",
         "descricao": "um ponteiro",
         "sala": "Sala de Estar",
-        "id": 9,
         "coletavel": True
     },
 
@@ -86,7 +82,6 @@ objetos= {
         "nome": "tesoura",
         "descricao": "afiada...",
         "sala": "Sala de Estar",
-        "id": 10,
         "coletavel": True
     },
 
@@ -94,7 +89,6 @@ objetos= {
         "nome": "chave estranha",
         "descricao": "que formato estranho... ",
         "sala": "Sala de Estar",
-        "id": 11,
         "coletavel": True
     },
     
@@ -102,7 +96,6 @@ objetos= {
         "nome": "corda",
         "descricao": "uma corda longa e resistente.",
         "sala": "Sala de Estar",
-        "id": 12,
         "coletavel": True
     },
 
@@ -110,7 +103,6 @@ objetos= {
         "nome": "gaveta da Cozinha",
         "descricao": "uma fechadura diferenciada",
         "sala": "Cozinha",
-        "id": 13,
         "coletavel": False,
         "aberta": False
     },
@@ -119,7 +111,6 @@ objetos= {
         "nome": "faca",
         "descricao": "uma faca afiada.",
         "sala": "Cozinha",
-        "id": 14,
         "coletavel": True,
         "dentro_de": 13
     },
@@ -128,7 +119,6 @@ objetos= {
         "nome": "crucifixo",
         "descricao": "afasta todos os males, até o diabo de uma gravura.",
         "sala": "Cozinha",
-        "id": 15,
         "coletavel": True
     },
 
@@ -136,9 +126,25 @@ objetos= {
         "nome": "Novril",
         "descricao": "uma droga que ajuda a não sentir dor sobre machucados intensos, porém... codeína.",
         "sala": "Banheiro",
-        "id": 16,
         "coletavel": True
-    }
+    },
+
+#objetos criados:
+
+    98: {
+        "nome": "relogio com ponteiro",
+        "descrição": "tic! tac!",
+        "sala": "Sala de Estar",
+        "coletavel": False
+        },
+
+    1113 {
+        "nome": "gaveta da cozinha aberta",
+        "descrição": "o interior da gaveta é estranho",
+        "sala": "Cozinha",
+        "coletavel": True
+    },
+
 }
 
 
