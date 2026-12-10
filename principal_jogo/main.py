@@ -1,4 +1,6 @@
 #iniciara o game
+import objetos
+from finais import finaisl
 
 import csv
 import operator
@@ -133,8 +135,11 @@ while inicio == True:
                 print()
                 print("=-" * 30)
                 print("Você descobriu o final 1! Parabéns!")
+
                 finais[0][3] += 1
                 progresso.salvar_finais(finais)
+
+
 
             elif resposta not in sim and resposta not in nao:
                 time.sleep(0.3)
@@ -142,7 +147,7 @@ while inicio == True:
                 entrou_na_casa = True
 
     # CONTINUACAO AQ💯💯💯💯💯,
-    while entrou_na_casa == True:
+    if entrou_na_casa == True:
         time.sleep(0.8)
         print("=-" * 30)
         print()

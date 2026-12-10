@@ -12,6 +12,19 @@ def perguntar_ver_finais(finais):
 
 def recomecar():
     recomecar = input("deseja recomeçar do zero? s/n? ").lower().strip()
+def ler_doc ():
+    with open("requirements.txt", "r") as arq:
+        conteudo = arq.read
+        partes = conteudo.split("§§§")
+        return partes
+import time
+
+inicio = True
+def recomecar_():
+    time.sleep(1)
+    print("deseja recomeçar do zero?")
+    
+    recomecar = input("s/n? ").lower().strip()
 
     while recomecar not in sim and recomecar not in nao:
         recomecar = input("Digite sim (s) ou não (n): ").lower().strip()
