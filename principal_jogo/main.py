@@ -134,7 +134,7 @@ while inicio == True:
                 entrou_na_casa = True
 
     # CONTINUACAO AQ💯💯💯💯💯,
-    while entrou_na_casa == True:
+    if entrou_na_casa == True:
         time.sleep(0.8)
         print("=-" *30)
         print()

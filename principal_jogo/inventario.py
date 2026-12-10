@@ -15,6 +15,6 @@ inventario = []
 def pegar_objeto(id):
     if id in objetos:
         if id not in inventario:
-            if id ["coletavel"] == True:
+            if id [3] == True:
                 inventario.append(id[0])
                 salvar_item(id)
