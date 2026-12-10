@@ -37,6 +37,12 @@ with open("progresso.csv", "w", newline="", encoding="utf-8") as arquivo:
     escritor = csv.writer(arquivo)
     escritor.writerows(progresso)
 
+
+with open("dados/finais.csv", "w", newline="", encoding="utf-8") as arquivo:
+
+    escrito = csv.writer(arquivo)
+    escrito.writerows(finais)
+
 #divisao#
 
 def mostrar_progresso():
@@ -64,4 +70,22 @@ def mostrar_progresso():
   
 mostrar_progresso()        
 
+#divisão
 
+def mostrar_finais():
+    with open("dados/finais.csv", "r", newline="", encoding="utf-8") as arquivo:
+
+        leitor = csv.reader(arquivo)
+        progresso = list(leitor)
+
+    print("=" * 100)
+    print("                                           SEUS FINAIS:")
+    print("-" * 100)
+    for linha in finais:
+        print(linha).replace("[]", "")
+        print("-" * 100)
+    print()
+  
+mostrar_finais()
+
+#no jogo, o python lê os dados, transforma em listas e deixa modificar, em strings.

@@ -19,7 +19,7 @@ objetos= {
     3: {
         "nome": "Quadro_diabo",
         "sala": "estudio",
-        "descricao": "Um quadro amaldiçoado do diabo, ele le da calafrios",
+        "descricao": "Um quadro amaldiçoado do diabo. Ele te dá calafrios.",
     },
 
     1000: {    #????/
@@ -36,30 +36,16 @@ objetos= {
     },
 
     5: {
-<<<<<<< HEAD
         "nome": "boneco",
         "descricao": "Um boneco assustador que lhe da singelos calafrios",
         "sala": "quarto",
-=======
-        "id": 5,
-        "disponivel": True,
-        "nome": "Chave de fenda",
-        "descricao": "Uma chave de fenda enferrujada. talvez possa ser útil para consertar algo.",
-        "sala": "Sala de Estar",
->>>>>>> 38e2da41289aceccf80dac9ba3e3332c29534c7a
         "coletavel": True
     },
 
     6:{
         "nome": "isqueiro",
         "descricao": "APENAS QUEIME O QUE LHE IMPEDE DE SAIR.",
-<<<<<<< HEAD
         "sala": "estudio",
-=======
-        "sala": "Sala de estar",
-        "id": 6,
-        "disponivel": True,
->>>>>>> 38e2da41289aceccf80dac9ba3e3332c29534c7a
         "coletavel": True
     },
 
