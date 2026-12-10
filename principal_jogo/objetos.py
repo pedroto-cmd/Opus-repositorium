@@ -1,6 +1,6 @@
 #programação dos objetos pistas etc
 
-objetos= {
+objetosl= {
     1: {
         "nome": "Quadro do jovem",
         "sala": "quarto",
@@ -104,7 +104,7 @@ objetos= {
         "disponivel": True,
         "coletavel": True,
         "consertado": False,
-        "hora": none
+        "hora": None
     },
 
     9: {

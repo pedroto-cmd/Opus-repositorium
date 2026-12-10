@@ -1,16 +1,16 @@
 #gerenciamento e loops do game
 def ler_doc ():
-    with open(requirements.txt, "r") as arq:
+    with open("requirements.txt", "r") as arq:
         conteudo = arq.read
         partes = conteudo.split("§§§")
         return partes
 import time
 
-inicio = true
+inicio = True
 def recomecar_():
     time.sleep(1)
     print("deseja recomeçar do zero?")
-
+    
     recomecar = input("s/n? ").lower().strip()
 
     while recomecar not in sim and recomecar not in nao:
