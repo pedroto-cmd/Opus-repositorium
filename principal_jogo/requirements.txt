@@ -1,7 +1,7 @@
 pygame-ce==2.5.8
 
-§§§
-Uma casa abandonada, mas algo me chama a entrar nela, e de repente quero tento entrar... Mas nem sei porquê, parece uma casa bizarra de um filme de terror, onde os adolescentes costumam morrer, e ainda tem sinal de facção da entrada. MEU DEUS QUE HORROR DE CASA!!! Deus me livre de entrar ali...
+§§§ 
+Uma casa abandonada, mas algo te chama a entrar nela, a mansão do pintor, o seu mais antigo familiar, o responsável pela praga de sua vida, o responsável pela morte de sua irmã, o responsável por tudo que sua descendência teve que sofrer.
 
 §§§
 puuuxa mas que c- ca- casa abandonada bonita, me faz até gaguejar, e é a mesma de ontem...
@@ -14,24 +14,83 @@ PARABENS, você morreu por uma bala perdida!
 
 Explicação: um tiroteio começou. Você não entrou na casa e morreu por uma bala perdida. Espero que se orgulhe disso.
 
-§§§
-
+§§§ #5
+Quando criança, seu pai, um famoso avaliador de artes, já tinha te falado do pintor, falava de uma maldição centenária e sobre todas as desgraças que o maldito causou, porem estranhamente, ele parecia obsecado por suas pinturas, como se apenas elas existissem
+§§§ #2
+Isso ate ele abandonar sua familia, e de repente querer entrar se torna uma obsessão... Voce sente uma estranha nostalgia, como se você sempre tivesse vivido nesse lugar.
+§§§ #3
 1 - O COMEÇO.
 =================
+A casa estranha, aparentemente dividida em sala de estar, quarto, estudio e sala de jantar. a sala de estar esta extremamente suja, tem teias de aranha em todos os cantos, os sofas tem um mofo imundo e as estantes tem livros quase em decomposição, não parece haver nada alem de um jornal velho que sobreviveu ao tempo em cima de um dos sofas
+§§§ #4
 
-Uma casa estranha, aparentemente dividida em cozinha, sala de estar, banheiro e quarto. Não consigo sair à porta, mas esses quadros... Me assustam. 
-=== / existem 3 quadros / ===
+§§§ #5
+O jornal diz; "Titulo: O pintor Doente"
+"O pintor famoso Lamine Beiçola morreu hoje em 1935, seu corpo foi encontrado no seu estudio, a frente de um quadro confidencial, seu pescoço estava em volto de uma corda"
+§§§ #6
+=== / O ESTUDIO / ===
+Um quarto extremamente imundo, cheio de quadros cobertos por teias de aranha e tinta vencidas, na sua frente tem um quadro coberto por um lençol, o quadro lhe causa calafrios indescritiveis de puro medo quase primordial.
+§§§ #7
+=== / INVESTIGAR O ESTUDIO / ===
+Voce encontra uma gaveta, ela esta trancada, uma chave pequena é nescessaria, você tira o pano em cima do quadro, uma face demoníaca se revela, não é possível acreditar que seu antigo familiar tenha desenhado algo tão horrível, uma criatura de tinta, mas a tinta parece sangue, e o sangue parece lamento.
+O quadro ao mesmo tempo que parece ser do pintor, não se assemelha a seu estilo, é como se algo o tivesse tomado enquanto ele fazia tal aberração
+Voce encontra uma pequena anotação em baixo de um dos quadros; "livro amarelo".
+§§§ #8
+=== / FINAL A AO INTERAGIR COM O QUADRO /===
+Porque você está contemplando isso? Você não sabe, não é capaz de se mover, tremer e chorar é a única coisa que você consegue fazer diante de tal horror, a criatura está te observando, observando seus pecados, observando seus arrependimentos.
+§§§ #9
+“Que face de demônio é essa?” você murmura, mas ouve algo lhe responder; “Que mascara de humano é essa?”, seu sangue sempre lhe pertenceu, e você sabe disso, sua face sempre foi tão velha dessa forma? Seus dentes sempre estiveram caídos naquele chão? De repente, você nem consegue ficar de pe.
+Caído de frente ao quadro, impotente, vê uma mão sair dele, depois um pé, e por fim seu corpo. Lhe observando, seu corpo agora flágio não consegue não pensar que foi um erro, sua vida, sua história, e o agora.
+Seu pai sempre te falou, a arte é um reflexo de quem a contempla. O quadro nunca foi a arte, você, é a verdadeira obra, e o quadro está de contemplando.
+§§§ #10
+=== / TER A CHAVE / ===
+Voce coloca a chave na gaveta, encontra um isqueiro (Voce adiquiriu "isqueiro") e uma pequena folha de um diario hoje ja destruido;
+"Minha familia morreu hoje queimada, maldita maldição que percorre meu sangue, maldito diabo cruel, cujo amaldiçou a carne da minha carne, e as mentes do futuro, minha irreponsabilidade trouxe minha gloria, mas tirou minha familia, maldito seja o dia, que eu sonhei, e desisti de meus sonhos, agora, velho e corcunda, sirvo apenas para queimar, nas mais profundas brasas do inferno, queimar ate meus ossos se carbonizarem, e ate minha grisalha barba se tornar apenas pó"
+§§§ #11
+=== / DESTRUIR O QUADRO COM A CRUZ / ===
+A cruz sagrada perfura o quadro, o diabo se contorce e se desmancha em sua frente, como se ele nunca tivesse sido verdadeiramente sangue nem carne, voce destruiu o quadro do diabo.
+§§§ #12
+=== / QUARTO / ===
+O quarto é sujo igual a todos os outros, a cama parece confortavel, e tem um relogio antigo, os ponteiros estão parados a meia noite.
+Tem um quadro de um jovem homem na cabiçeira da cama.
+§§§ #13
+=== / Investigar o quarto / ===
+O quarto tem uma chave pequena (voce conseguiu a chave pequena) em cima da cama, o relogio parece ter algo dentro, algo leve... Parece que ele so abre com o horario certo.
+Um quadro homem, seu rosto exibe um olhar de esperança, um olhar que talvez você tenha perdido a muito tempo, o quadro parece menos profissional do que os outros, talvez tenha sido o primeiro do pintor? Você não consegue ter certeza.
+Algo lhe diz para não olhar para sua face por muito tempo...
 
-De súbito, soube, talvez pela sua descendência direta de seu pai, que teria de dar um jeito de destruir os quadros para sair.
-
-§§§
-
-ARQUIVO 01 - O PASSADO DO PINTOR
-========================================
-escrever texto da história
-
-§§§
-
-
-
-
+§§§ #14
+=== / Interagir com o quadro que leva ao final b / ===
+Você nunca se sentiu tão hipnotizado por um sorriso tão aberto, um olhar tão amedrontado.
+O sorriso sempre esteve coberto por sangue? Os olhos sempre estiveram costurados? Entre perguntas sem resposta, seus olhos não conseguem parar de a observar, parar de a adorar parece pecado.
+Seu pai sempre te falou, a arte é um reflexo de quem a contempla. O quadro nunca foi a arte, você, é a verdadeira obra, e o quadro está de contemplando.
+§§§ #15
+=== / Por a hora exata / ===
+Voce coloca a hora exata, a hora do nascimento do pintor.
+A porta do relogio se abre, mostrando um boneco de pano de um marinheiro, e uma carta;
+"Meu filho, esse é o boneco que voce tanto amava. Faz um tempo que voce mudou, se afastou de sua mãe e pai, estou lhe mandando esse boneco para ti, eu sei como voce se trancava no quarto para brincar com ele, voce trancava a porta, e apos eu e seu pai entrar de novo, voce ja estava dormindo, com saudades, mamae"
+§§§ #16
+=== / Destruir o quadro / ===
+Voce tranca o boneco e no quarto, voce tranca a porta, um estrondo insurdecedor é ouvido, quase como se demonios do inferno lutassem para saber quem é o pior, ao abrir o quarto, o boneco esta destruido, rasgasdo ao meio, porem a tinta do jovem esta espalahda pelo quarto, a tinta apresenta uma cor semelhante a sangue. 
+§§§ #17
+=== / SALA DE JANTAR / ===
+A sala esta com mofo e comida podre, algumas carnes voce questiona de onde veio, na frente da grande mesa de jantar, tem um quadro de um velho, e diversos armarios em volta, a maioria trancado.
+§§§ #18
+=== / INVESTIGAR / ===
+Ao investigar, os armarios não trancados apenas tem carne apodrescida, porem, vasculhando, voce encontra uma pequena passagem em volta de um armario com... livros? Porem não tem a menor ideia de como abrir, voce encontra um pedaço de uma carta escrita; "10 horas e 25 minutos, foi a hora que nasci, a hora mais amaldiçoada que minha familia teve"
+Um quadro de um velho destruído, seu rosto exibe um olhar de desespero, um olhar de alguém que já perdeu tudo, você não consegue nem imaginar a sensação de tal desgraça.
+O quadro parece o bastante profissional, se assemelhando com a era de ouro do pintor.
+§§§ #19
+=== / Abrir a passagem / ===
+Voce puxa o livro amarelo no canto direito da estante, ao puxar o livro, voce abre uma passagem secreta, é uma pequena capela, agora voce entende onde a riqueza daquele homem estava, a capela é feita de ouro, porem exibe diversos simbolos irreconheciveis, olhar para eles lhe faz sentir coisas inesplicaveis, uma loucura tenta te consumir a orar, mas orar para quem? não importa, voce não sucumbe, voce encontra porem um cruxifixo em cima do altar, e uma pequena caixa de madeira, ao abrir, uma carta;
+"Oh meu lord, meu santo caido, me traga suas graças para que eu deixe minha atual presença, corte minhas assas para eu voar, corte minha garganta para poder falar, e decepe minha mãos para poder pintar, que a cruz sagrada nunca lhe toque, que nunca lhe apeteça, que em seu sangue de enxofre eu me banhe, e em sua presença eu me perca"
+§§§ #20
+=== / Interagir com o quadro, final c / ===
+O velho tem um olhar que lhe hipnotiza, pena é a única coisa que você consegue sentir, uma culpa estrema lhe preenche de dentro para fora, mas... De que exatamente?
+Você não fizera nada ao velho, então porque ele tem que te atormentar tanto? Uma corda no seu pescoço parece atraente, o quadro a puxa cada vez mais, cada vez mais, você sempre se sentiu afogado, talvez a única coisa a fazer é deixar a água te levar.
+Seu pai sempre te falou, a arte é um reflexo de quem a contempla. O quadro nunca foi a arte, você, é a verdadeira obra, e o quadro está de contemplando.
+§§§ #21
+=== / Final S, destruir todos os quadros / ===
+Voce destruiu tudo... ao voltar para a casa, olhar para a janela parece um pesadelo, o demonio ainda esta la no seu quintal, te observando, te esperando, aceitar é realmente sua escolha? Ao menos parece a melhor... deitado no sofa, a unica coisa que voce sente é... calma? voce apenas encara tranquilamente o diabo, porem ele não lhe encara de volta.
+Voce conseguiu acabar com a amaldição do resto de sua descendencia, porem não acabou com a sua propria praga.
+§§§ #22

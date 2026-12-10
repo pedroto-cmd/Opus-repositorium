@@ -1,29 +1,25 @@
 #gerenciamento e loops do game
-def ler_doc ():
-    with open(requirements.txt, "r") as arq:
-        conteudo = arq.read
-        partes = conteudo.split("§§§")
-        return partes
-import time
+inicio = True
+import progresso
+sim = ["sim", "s"]
+nao = ["nao", "não", "n"]
 
-inicio = true
-def recomecar_():
-    time.sleep(1)
-    print("deseja recomeçar do zero?")
+def perguntar_ver_finais(finais):
+    ver_final = input("deseja ver seus finais desbloqueados? s/n? ").lower().strip()
+    if ver_final in sim:
+        progresso.ver_finais(finais)
 
-    recomecar = input("s/n? ").lower().strip()
+
+def recomecar():
+    recomecar = input("deseja recomeçar do zero? s/n? ").lower().strip()
 
     while recomecar not in sim and recomecar not in nao:
         recomecar = input("Digite sim (s) ou não (n): ").lower().strip()
 
     if recomecar in nao:
         print("JOGO ENCERRADO. OBRIGADO POR JOGAR!")
-        inicio = False
-        return inicio
-
+        return False
     else:
+        return True
 
-        print("certo! vamos recomeçar.")
-
-recomecar()
 

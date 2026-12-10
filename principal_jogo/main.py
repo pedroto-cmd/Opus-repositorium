@@ -1,8 +1,12 @@
 #iniciara o game
-import objetos
 
+import csv
 import operator
 import time
+from pathlib import Path
+import jogo
+import objetos
+import progresso
 
 sim = ["sim", "s"]
 nao = ["nao", "não", "n"]
@@ -21,6 +25,11 @@ if iniciar in sim:
 else:
     print("deveria nem ter executado😤.")
 
+finais = progresso.carregar_finais()
+for final in finais:
+    final[3] = int(final[3])
+matriz_progresso = progresso.criar_progresso()
+
 
 #==========================================================#
 
@@ -30,7 +39,8 @@ print("=-" * 30)
 
 if inicio == True:
 
-    with open("Opus-repositorium/principal_jogo/requirements.txt", "r", encoding="utf-8") as arq:
+    caminho_texto = Path(__file__).parent / "requirements.txt"
+    with open(caminho_texto, "r", encoding="utf-8") as arq:
         conteudo = arq.read()
 
     partes = conteudo.split("§§§")
@@ -113,9 +123,9 @@ while inicio == True:
                 entrou_na_casa = True
 
             elif resposta in nao:
-                time.sleep(0.2)
+                time.sleep(0.3)
                 print("=-" * 30)
-                time.sleep(1)
+                time.sleep(2)
 
                 print(partes[4])
 
@@ -124,8 +134,7 @@ while inicio == True:
                 print("=-" * 30)
                 print("Você descobriu o final 1! Parabéns!")
                 finais[0][3] += 1
-
-                #corrigir o negocio aqui do recomecar
+                progresso.salvar_finais(finais)
 
             elif resposta not in sim and resposta not in nao:
                 time.sleep(0.3)
@@ -135,33 +144,27 @@ while inicio == True:
     # CONTINUACAO AQ💯💯💯💯💯,
     while entrou_na_casa == True:
         time.sleep(0.8)
-        print("=-" *30)
+        print("=-" * 30)
         print()
         time.sleep(0.8)
         print("você entrou na casa, mas não consegue sair. Está na sala de estar.")
 
         #final_principal:#
-        
-        
-        
+
+        # quando a história continuar, troque isto pela lógica da casa. deixa isso no final
+        entrou_na_casa = False
+
+
 #===========================RECOMECAR===========================#
     time.sleep(1)
 
-    print("deseja recomeçar do zero?")
 
-    ver_finais = input("s/n? ").lower().strip()
-    recomecar = input("s/n? ").lower().strip()
+    ver_final = input("deseja ver seus finais desbloqueados? s/n? ").lower().strip()
+    if ver_final in sim:
+        progresso.ver_finais(finais)
 
-    while recomecar not in sim and recomecar not in nao:
-        recomecar = input("Digite sim (s) ou não (n): ").lower().strip()
-
-    if recomecar in nao:
-        print("JOGO ENCERRADO. OBRIGADO POR JOGAR!")
-        inicio = False
-
-    else:
-
-        print("certo! vamos recomeçar.")
+    inicio = jogo.recomecar()
+    
 
 
 

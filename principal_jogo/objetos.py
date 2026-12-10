@@ -25,7 +25,7 @@ objetos= {
     1000: {    #????/
         "nome": "sofááááááá",
         "sala": "Sala de Estar",
-        "descricao": "veja o que tem em cima! mas que sofá frágil...",
+        "descricao": "veja o que tem em cima! O dono provavelmente tinha medo de que algo afiado estivesse perto do sofá.",
     },
 
     4: {
@@ -50,10 +50,9 @@ objetos= {
     },
 
     7: {
-        "nome": "arquivos",
+        "nome": "arquivos1",
         "descricao": "informações confidenciais? Jornal? ou um passado? Que importa... Mas talvez seja bom ler ",
         "sala": "Sala de Estar",
-        "id": 7,
         "disponivel": True,
         "coletavel": True,
         "lerarq1": False,
@@ -67,7 +66,7 @@ objetos= {
         "disponivel": True,
         "coletavel": True,
         "consertado": False,
-        "hora": none
+        "hora": None
     },
 
     9: {
@@ -148,7 +147,7 @@ objetos= {
 
     98: {
         "nome": "relogio com ponteiro",
-        "descrição": "tic! tac!",
+        "descrição": "da até para mudar a hora!",
         "sala": "Sala de Estar",
         "coletavel": False
         },
