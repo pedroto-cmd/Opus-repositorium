@@ -5,6 +5,7 @@ objetosl= {
         "nome": "Quadro do jovem",
         "sala": "quarto",
         "descricao": "Um quadro homem, seu rosto exibe um olhar de esperança, um olhar que talvez você tenha perdido a muito tempo, o quadro parece menos profissional do que os outros, talvez tenha sido o primeiro do pintor? Você não consegue ter certeza \nAlgo lhe diz para não olhar para sua face por muito tempo...",
+        "id": 1,
         "dilacerado": False
 
     },
@@ -13,6 +14,7 @@ objetosl= {
         "nome": "Quadro do velho",
         "sala": "Sala de Jantar",
         "descricao": "Um quadro de um velho destruído, seu rosto exibe um olhar de desespero, um olhar de alguém que já perdeu tudo, você não consegue nem imaginar a sensação de tal desgraça. \nO quadro parece o bastante profissional, se assemelhando com a era de ouro do pintor",
+        "id": 2,
         "queimado": False
     },
 
@@ -20,6 +22,7 @@ objetosl= {
         "nome": "Quadro do diabo",
         "sala": "estudio",
         "descricao": "O quadro ao mesmo tempo que parece ser do pintor, não se assemelha a seu estilo, é como se algo o tivesse tomado enquanto ele fazia tal aberração \nVoce encontra uma pequena anotação em baixo de um dos quadros; 'livro amarelo'",
+        "id": 3,
         "exorcizado": False
     },
 
@@ -27,6 +30,7 @@ objetosl= {
         "nome": "livro amarelo",
         "sala": "estudio",
         "descricao": "Um livro estranho, parece que ele quer ser colocado em algum lugar...",
+        "id": 1000,
         "coletavel": True
     },
 
@@ -34,6 +38,7 @@ objetosl= {
         "nome": "cruxifixo",
         "descricao": "Um cruxifixo divino",
         "sala": "sala de jantar",
+        "id": 4,
         "coletavel": True
     },
 
@@ -41,6 +46,7 @@ objetosl= {
         "nome": "boneco",
         "descricao": "Um boneco assustador que lhe da singelos calafrios, o pintor vivia trancado com ele em seu quarto quando mais jovem",
         "sala": "quarto",
+        "id": 5,
         "coletavel": True
     },
 
@@ -48,7 +54,8 @@ objetosl= {
         "nome": "isqueiro",
         "descricao": "Algo lhe faz sentir que... talvez, queimar não seja tão ruim assim...",
         "sala": "estudio",
-        "coletavel": True
+        "id": 6,
+        "coletavel": True,
     },
 
     7: { #junto do isqueiro que se consegue
@@ -102,7 +109,7 @@ objetosl= {
         "sala": "Sala de Estar",
         "id": 8,
         "disponivel": True,
-        "coletavel": True,
+        "coletavel": False,
         "consertado": False,
         "hora": None
     },
