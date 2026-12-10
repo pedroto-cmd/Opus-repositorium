@@ -2,30 +2,32 @@
 
 objetos= {
     1: {
-        "nome": "Quadro_jovem",
+        "nome": "Quadro do jovem",
         "sala": "quarto",
-        "descricao": "Um quadro muito antigo do jovem pintor",
-        "queimado": False
+        "descricao": "Um quadro homem, seu rosto exibe um olhar de esperança, um olhar que talvez você tenha perdido a muito tempo, o quadro parece menos profissional do que os outros, talvez tenha sido o primeiro do pintor? Você não consegue ter certeza \nAlgo lhe diz para não olhar para sua face por muito tempo...",
+        "dilacerado": False
 
     },
 
     2: {
-        "nome": "Quadro_velho",
+        "nome": "Quadro do velho",
         "sala": "Sala de Jantar",
-        "descricao": "Um quadro esquisito do pintor velho",
-        "dilacerado": False
+        "descricao": "Um quadro de um velho destruído, seu rosto exibe um olhar de desespero, um olhar de alguém que já perdeu tudo, você não consegue nem imaginar a sensação de tal desgraça. \nO quadro parece o bastante profissional, se assemelhando com a era de ouro do pintor",
+        "queimado": False
     },
 
     3: {
-        "nome": "Quadro_diabo",
+        "nome": "Quadro do diabo",
         "sala": "estudio",
-        "descricao": "Um quadro amaldiçoado do diabo. Ele te dá calafrios.",
+        "descricao": "O quadro ao mesmo tempo que parece ser do pintor, não se assemelha a seu estilo, é como se algo o tivesse tomado enquanto ele fazia tal aberração \nVoce encontra uma pequena anotação em baixo de um dos quadros; 'livro amarelo'",
+        "exorcizado": False
     },
 
-    1000: {    #????/
-        "nome": "sofááááááá",
-        "sala": "Sala de Estar",
-        "descricao": "veja o que tem em cima! mas que sofá frágil...",
+    1000: {    
+        "nome": "livro amarelo",
+        "sala": "estudio",
+        "descricao": "Um livro estranho, parece que ele quer ser colocado em algum lugar...",
+        "coletavel": True
     },
 
     4: {
@@ -37,28 +39,63 @@ objetos= {
 
     5: {
         "nome": "boneco",
-        "descricao": "Um boneco assustador que lhe da singelos calafrios",
+        "descricao": "Um boneco assustador que lhe da singelos calafrios, o pintor vivia trancado com ele em seu quarto quando mais jovem",
         "sala": "quarto",
         "coletavel": True
     },
 
     6:{
         "nome": "isqueiro",
-        "descricao": "APENAS QUEIME O QUE LHE IMPEDE DE SAIR.",
+        "descricao": "Algo lhe faz sentir que... talvez, queimar não seja tão ruim assim...",
         "sala": "estudio",
         "coletavel": True
     },
 
-    7: {
-        "nome": "arquivos",
-        "descricao": "informações confidenciais? Jornal? ou um passado? Que importa... Mas talvez seja bom ler ",
-        "sala": "Sala de Estar",
+    7: { #junto do isqueiro que se consegue
+        "nome": "carta queimada",
+        "descricao": "'Minha familia morreu hoje queimada, maldita maldição que percorre meu sangue, maldito diabo cruel, cujo amaldiçou a carne da minha carne, e as mentes do futuro, minha irreponsabilidade trouxe minha gloria, mas tirou minha familia, maldito seja o dia, que eu sonhei, e desisti de meus sonhos, agora, velho e corcunda, sirvo apenas para queimar, nas mais profundas brasas do inferno, queimar ate meus ossos se carbonizarem, e ate minha grisalha barba se tornar apenas pó'",
+        "sala": "estudio",
         "id": 7,
         "disponivel": True,
         "coletavel": True,
         "lerarq1": False,
     },
-
+    67: { #carta que fala o horario da morte do pintor
+        "nome": "carta de desapego",
+        "descricao": "'O pintor morreu as 21 horas e 30 minutos por suicidio, deixando uma coletania de quadr...' (o resto parece estar rasgado)",
+        "sala": "quarto",
+        "id": 67,
+        "disponivel": True,
+        "coletavel": True,
+        "lerarq1": False,
+    },
+    77: { #carta da mãe do pintor
+    "nome": "carta de apego",
+    "descricao": "Meu filho, esse é o boneco que voce tanto amava. Faz um tempo que voce mudou, se afastou de sua mãe e pai, estou lhe mandando esse boneco para ti, eu sei como voce se trancava no quarto para brincar com ele, voce trancava a porta, e apos eu e seu pai entrar de novo, voce ja estava dormindo, com saudades, mamae",
+    "sala": "quarto",
+    "id": 77,
+    "disponivel": True,
+    "coletavel": True,
+    "lerarq1": False,
+    },
+    666: { #carta de veneração do pintor ao djabo, encontrada na passagem secreta na sala de jantar
+    "nome": "carta de veneração",
+    "descricao": "Oh meu lord, meu santo caido, me traga suas graças para que eu deixe minha atual presença, corte minhas assas para eu voar, corte minha garganta para poder falar, e decepe minha mãos para poder pintar, que a cruz sagrada nunca lhe toque, que nunca lhe apeteça, que em seu sangue de enxofre eu me banhe, e em sua presença eu me perca",
+    "sala": "sala de jantar",
+    "id": 666,
+    "disponivel": True,
+    "coletavel": True,
+    "lerarq1": False,
+    },
+    90: { #carta inicial em cima do sofááá
+    "nome": "carta ao passado",
+    "descricao": "O pintor famoso Lamine Beiçola morreu hoje em 1935, seu corpo foi encontrado no seu estudio, a frente de um quadro confidencial, seu pescoço estava em volto de uma corda",
+    "sala": "sala de estar",
+    "id": 90,
+    "disponivel": True,
+    "coletavel": True,
+    "lerarq1": False,
+    },
     8: {
         "nome": "relógio",
         "descricao": "Um relógio antigo, o ponteiro não se move, a não ser que você consiga consertá-lo.",
@@ -126,14 +163,6 @@ objetos= {
         "dentro_de": 1113
     },
 
-    15: {
-        "nome": "crucifixo",
-        "descricao": "afasta todos os males, até o diabo de uma gravura.",
-        "sala": "Cozinha",
-        "id": 15,
-        "disponivel": True,
-        "coletavel": True
-    },
 
     16: {
         "nome": "Novril",
