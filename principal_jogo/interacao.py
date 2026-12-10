@@ -1,4 +1,4 @@
-import objetos
+from objetos import objetosl
 
 # iu = item utilizado
 # id = id

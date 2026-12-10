@@ -9,7 +9,7 @@ sala_atual = 0
 def comodos():
     global sala_atual
     if sala_atual == 0:
-        print("Voce esta no comodo sala de estar, deseja ir para qual comodo? \n 1 - Ir para o estudio \n 2 - Ir para a sala de jantar \n 3 - Ir para o quarto \n 4 - Investigar")
+        print("Voce esta na sala de estar, deseja ir para qual comodo? \n 1 - Ir para o estudio \n 2 - Ir para a sala de jantar \n 3 - Ir para o quarto \n 4 - Investigar")
 #escolher o andar por numero ne pay
         acao = input("Escolha qual quer ir: ")
 
@@ -27,6 +27,7 @@ def comodos():
     else:
         print("O que deseja fazer?\n 1-Voltar \n 2-Investigar \n 3-Interagir com o quadro")
         acao = input("O que ira fazer? ")
+        
 #agora, voce sempre tera ao menos uma opção, interagir com voltar ne pay
         if acao == "1":
             sala_atual = 0
@@ -36,6 +37,7 @@ def comodos():
         elif acao == "3":
             investigação.quadros(sala_atual)
     comodos()
+
 comodos()
 
     
