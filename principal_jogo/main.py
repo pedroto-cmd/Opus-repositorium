@@ -1,5 +1,6 @@
 #iniciara o game
 import objetos
+from finais import finaisl
 
 import operator
 import time
@@ -123,7 +124,7 @@ while inicio == True:
                 print()
                 print("=-" * 30)
                 print("Você descobriu o final 1! Parabéns!")
-                finais[0][3] += 1
+                finaisl[0][3] += 1
 
                 #corrigir o negocio aqui do recomecar
 
@@ -162,14 +163,3 @@ while inicio == True:
     else:
 
         print("certo! vamos recomeçar.")
-
-
-
-
-            
-
-
-
-
-
-
