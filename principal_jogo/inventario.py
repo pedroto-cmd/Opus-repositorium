@@ -1,5 +1,5 @@
 import csv
-import objetos
+from objetos import objetosl
 
 #csv inventário
 
@@ -13,8 +13,10 @@ def salvar_item(id):
 inventario = []
 
 def pegar_objeto(id):
-    if id in objetos:
+    if id in objetosl:
         if id not in inventario:
-            if id [3] == True:
-                inventario.append(id[0])
-                salvar_item(id)
+            if id [5] == True:
+                if id[6] == True:
+                    if id[]
+                        inventario.append(id[0])
+                        salvar_item(id)
