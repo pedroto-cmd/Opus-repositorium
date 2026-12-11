@@ -1,6 +1,7 @@
 #programação dos objetos pistas etc
 
 objetosl= {
+    
     1: {
         "nome": "Quadro do jovem",
         "sala": "quarto",

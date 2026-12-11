@@ -7,8 +7,13 @@ import operator
 import time
 from pathlib import Path
 import jogo
-import objetos
+from objetos import objetosl
 import progresso
+from pathlib import Path
+from inventario import exibir_inv, pegar_objeto, salvar_item
+
+arquivodeinventario = Path(__file__).resolve().parent / "dados"
+arquivo_inv = arquivodeinventario / "inventario.csv"
 
 sim = ["sim", "s"]
 nao = ["nao", "não", "n"]
@@ -149,9 +154,9 @@ while inicio == True:
     # CONTINUACAO AQ💯💯💯💯💯,
     if entrou_na_casa == True:
 
-        quadro1_dilacerado = objetos1[1]["dilacerado"]
-        quadro2_queimado = objetos1[2]["queimado"]
-        quadro3_exorcizado = objetos1[3]["exorcizado"]
+        quadro1_dilacerado = objetosl[1]["dilacerado"]
+        quadro2_queimado = objetosl[2]["queimado"]
+        quadro3_exorcizado = objetosl[3]["exorcizado"]
 
         if entrou_na_casa:
             time.sleep(0.8)
@@ -167,12 +172,12 @@ while inicio == True:
             entrou_na_casa = False
 
         if resposta in "Ee":
-            0 = 0 #função "ver inventario" PP
-
+            exibir_inv()
+            
         if resposta in "Pp":
             progresso.mostrar_progresso()
 
-        if objetos1[1]["dilacerado"] == True and objetos1[2]["queimado"] == True and objetos1[3]["exorcizado"] == True:
+        if objetosl[1]["dilacerado"] == True and objetosl[2]["queimado"] == True and objetosl[3]["exorcizado"] == True:
             print(partes[20])
             time.sleep(4)
             print("PARABÉNS, VOCÊ GANHOU O JOGO COM O FINAL BOM!")
