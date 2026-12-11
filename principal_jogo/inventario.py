@@ -20,4 +20,17 @@ def pegar_objeto(id):
                     inventario.append(objetosl[id]["nome"])
                     salvar_item(id)
 
-pegar_objeto(4)
+#pegar_objeto(4)
+#pegar_objeto(6)
+
+def exibir_inv():
+    with open("inventario.csv", mode="r", newline="", encoding="utf-8") as exibirinve:
+        escritor = csv.reader(exibirinve)
+        print("")
+        print("Inventário:")
+        print("")
+        for linha in escritor:
+            print(linha[0])
+        print("")
+
+exibir_inv()
