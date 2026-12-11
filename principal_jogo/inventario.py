@@ -4,9 +4,9 @@ from objetos import objetosl
 #csv inventário
 
 def salvar_item(id):
-    with open("inventario.csv", mode="w", newline="") as salvarinv:
-        escritor = csv.writer
-        csv.writer(id)
+    with open("inventario.csv", mode="a", newline="", encoding="utf-8") as salvarinv:
+        escritor = csv.writer(salvarinv)
+        escritor.writerow([objetosl[id]["nome"]])
 
 #para o inventário
 
@@ -14,9 +14,10 @@ inventario = []
 
 def pegar_objeto(id):
     if id in objetosl:
-        if id not in inventario:
-            if id [5] == True:
-                if id[6] == True:
-                    if id[]
-                        inventario.append(id[0])
-                        salvar_item(id)
+        if objetosl[id]["nome"] not in inventario:
+            if objetosl[id]["coletavel"] == True:
+                if objetosl[id]["disponivel"] == True:
+                    inventario.append(objetosl[id]["nome"])
+                    salvar_item(id)
+
+pegar_objeto(4)
