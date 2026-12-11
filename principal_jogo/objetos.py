@@ -135,7 +135,7 @@ objetosl= {
 
     11: {
         "nome": "chave estranha",
-        "descricao": "que formato estranho... ",
+        "descricao": "que formato estranho... um formato de 12:00",
         "sala": "Sala de Estar",
         "id": 11,
         "disponivel": True,
@@ -161,20 +161,10 @@ objetosl= {
         "aberta": False
     },
 
-    14: {
-        "nome": "faca",
-        "descricao": "uma faca afiada.",
-        "sala": "Cozinha",
-        "id": 14,
-        "disponivel": True,
-        "coletavel": True,
-        "dentro_de": 1113
-    },
-
 
     16: {
         "nome": "Novril",
-        "descricao": "uma droga que ajuda a não sentir dor sobre machucados intensos, porém... codeína.",
+        "descricao": "uma droga que ajuda a não sentir dor sobre machucados intensos, porém... codeína. sempre tomar às 12:00",
         "sala": "Banheiro",
         "id": 16,
         "disponivel": True,

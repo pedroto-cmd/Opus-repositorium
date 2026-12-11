@@ -47,6 +47,23 @@ def carregar_progresso():
     return progresso
 
 
+def mostrar_progresso():
+    progresso = carregar_progresso()
+
+    print("=" * 91)
+    print("                                     PROGRESSO DA INVESTIGAÇÃO")
+    print("=" * 91)
+
+    print(f"{progresso[0][0]:<25} | {progresso[0][1]:^12} | {progresso[0][2]:^12} | {progresso[0][3]:^12} | {progresso[0][4]:^12}")
+
+    print("-" * 91)
+
+    for linha in progresso[1:]:
+        print(f"{linha[0]:<25} | {linha[1]:^12} | {linha[2]:^12} | {linha[3]:^12} | {linha[4]:^12}")
+
+    print("=" * 91)
+    print()
+
 #funcao4.1 - colocar dentro da funcao sala atual de joao. objetivo: ver visitar.
 def progresso_visita(progresso, sala_atual):
     sala_atual += 1

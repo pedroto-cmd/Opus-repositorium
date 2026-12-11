@@ -148,12 +148,36 @@ while inicio == True:
 
     # CONTINUACAO AQ💯💯💯💯💯,
     if entrou_na_casa == True:
-        time.sleep(0.8)
-        print("=-" * 30)
-        print()
-        time.sleep(0.8)
-        print("você entrou na casa, mas não consegue sair. Está na sala de estar.")
 
+        quadro1_dilacerado = objetos1[1]["dilacerado"]
+        quadro2_queimado = objetos1[2]["queimado"]
+        quadro3_exorcizado = objetos1[3]["exorcizado"]
+
+        if entrou_na_casa:
+            time.sleep(0.8)
+            print("=-" * 30)
+            print()
+            time.sleep(0.8)
+            print(partes[5])
+
+        time.sleep(5)
+        resposta = jogo.menu()
+
+        if resposta in "Qq":
+            entrou_na_casa = False
+
+        if resposta in "Ee":
+            0 = 0 #função "ver inventario" PP
+
+        if resposta in "Pp":
+            progresso.mostrar_progresso()
+
+        if objetos1[1]["dilacerado"] == True and objetos1[2]["queimado"] == True and objetos1[3]["exorcizado"] == True:
+            print(partes[20])
+            time.sleep(4)
+            print("PARABÉNS, VOCÊ GANHOU O JOGO COM O FINAL BOM!")
+            entrou_na_casa = False
+        
         #final_principal:#
 
         # quando a história continuar, troque isto pela lógica da casa. deixa isso no final
