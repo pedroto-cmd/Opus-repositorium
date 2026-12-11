@@ -1,14 +1,15 @@
 #iniciara o game
+import salas
+import investigação
 import objetos
-from finais import finaisl
+import inventario
+import interacao
+import jogo
+import progresso
 
 import csv
-import operator
 import time
 from pathlib import Path
-import jogo
-import objetos
-import progresso
 
 sim = ["sim", "s"]
 nao = ["nao", "não", "n"]
@@ -146,42 +147,96 @@ while inicio == True:
                 print("vamos considerar seu erro de digitação como um sim! OBA!")
                 entrou_na_casa = True
 
-    # CONTINUACAO AQ💯💯💯💯💯,
+    #=======================divisao====================#
+
     if entrou_na_casa == True:
 
-        quadro1_dilacerado = objetos1[1]["dilacerado"]
-        quadro2_queimado = objetos1[2]["queimado"]
-        quadro3_exorcizado = objetos1[3]["exorcizado"]
+        time.sleep(0.8)
+        print("=-" * 30)
+        print()
+        print(partes[5])
 
-        if entrou_na_casa:
-            time.sleep(0.8)
-            print("=-" * 30)
-            print()
-            time.sleep(0.8)
-            print(partes[5])
+        # Define o cômodo inicial.
+        sala_atual = salas.sala_inicial
 
-        time.sleep(5)
-        resposta = jogo.menu()
+        while entrou_na_casa == True:
 
-        if resposta in "Qq":
-            entrou_na_casa = False
+            nome_sala = salas.salas[sala_atual]
 
-        if resposta in "Ee":
-            0 = 0 #função "ver inventario" PP
+            print("\nVocê está em:", nome_sala)
 
-        if resposta in "Pp":
-            progresso.mostrar_progresso()
+            resposta = jogo.menu()
 
-        if objetos1[1]["dilacerado"] == True and objetos1[2]["queimado"] == True and objetos1[3]["exorcizado"] == True:
-            print(partes[20])
-            time.sleep(4)
-            print("PARABÉNS, VOCÊ GANHOU O JOGO COM O FINAL BOM!")
-            entrou_na_casa = False
+
+            # INVESTIGAR SALA
+
+            if resposta == "i":
+
+                investigação.investigar(nome_sala)
+
+                salas.investigar_sala(sala_atual)
+
+
+            # UTILIZAR ITEM
+
+            elif resposta == "u":
+
+                interacao.interagir(nome_sala)
+
+
+            # MUDAR DE CÔMODO
+
+            elif resposta == "m":
+
+                sala_atual = salas.comodos(sala_atual)
+
+
+            # VER INVENTÁRIO
+
+            elif resposta == "e":
+
+                inventario.mostrar_inventario()
+
+
+            # VER PROGRESSO
+
+            elif resposta == "p":
+
+                progresso.mostrar_progresso()
+
+
+            # SAIR DA EXPLORAÇÃO
+
+            elif resposta == "q":
+
+                entrou_na_casa = False
+
+
+            # VERIFICAR FINAL BOM
+
+            if (
+                objetos.objetos[1]["dilacerado"] == True
+                and objetos.objetos[2]["queimado"] == True
+                and objetos.objetos[3]["exorcizado"] == True
+            ):
+
+                print(partes[20])
+
+                time.sleep(4)
+
+                print("PARABÉNS, VOCÊ GANHOU O JOGO COM O FINAL BOM!")
+
+                finais[1][3] += 1
+
+                progresso.salvar_finais(finais)
+
+                entrou_na_casa = False
+
         
         #final_principal:#
 
         # quando a história continuar, troque isto pela lógica da casa. deixa isso no final
-        entrou_na_casa = False
+
 
 
 #===========================RECOMECAR===========================#

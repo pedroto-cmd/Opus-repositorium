@@ -1,23 +1,41 @@
-import csv
-from objetos import objetosl
+import objetos
 
-#csv inventário
+itens = []
 
-def salvar_item(id):
-    with open("inventario.csv", mode="a", newline="", encoding="utf-8") as salvarinv:
-        escritor = csv.writer(salvarinv)
-        escritor.writerow([objetosl[id]["nome"]])
+def mostrar_inventario():
+    print("\n========== INVENTÁRIO ==========")
 
-#para o inventário
+    if len(itens) == 0:
+        print("Seu inventário está vazio.")
 
-inventario = []
+    else:
+        for id_objeto in itens:
+            print(f"{id_objeto} - {objetos.objetos[id_objeto]['nome']}")
 
-def pegar_objeto(id):
-    if id in objetosl:
-        if objetosl[id]["nome"] not in inventario:
-            if objetosl[id]["coletavel"] == True:
-                if objetosl[id]["disponivel"] == True:
-                    inventario.append(objetosl[id]["nome"])
-                    salvar_item(id)
+    print("=" * 33)
 
-pegar_objeto(4)
+def pegar_objeto(id_objeto, sala_atual):
+    if id_objeto not in objetos.objetos:
+        print("Esse objeto não existe.")
+        return
+
+    objeto = objetos.objetos[id_objeto]
+
+    if objeto["sala"] != sala_atual:
+        print("Esse objeto não pertence a esta sala.")
+        return
+
+    if id_objeto in itens:
+        print("Você já possui esse objeto.")
+        return
+
+    if objeto["coletavel"] == False:
+        print("Você não pode coletar esse objeto.")
+        return
+
+    itens.append(id_objeto)
+    objeto["coletavel"] = False
+    print(f"Você coletou: {objeto['nome']}!")
+
+def limpar_inventario():
+    itens.clear()
