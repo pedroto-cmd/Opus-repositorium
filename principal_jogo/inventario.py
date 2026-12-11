@@ -32,3 +32,9 @@ def exibir_inv():
         for linha in escritor:
             print(linha[0])
         print("")
+
+
+def interagir_quadro():
+    print("")
+    exibir_inv()
+    iten_utilizado = input("item utilizado: ")
