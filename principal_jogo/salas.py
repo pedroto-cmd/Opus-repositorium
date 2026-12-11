@@ -10,8 +10,10 @@ sala_atual = 0
 def comodos():
     global sala_atual
     if sala_atual == 0:
-        print("Voce esta na sala de estar, oque deseja fazer? \n 1 - Ir para o estudio \n 2 - Ir para a sala de jantar \n 3 - Ir para o quarto \n 4 - Investigar \n 5 - Inventário")
-#escolher o andar por numero ne pay
+        print("")
+        print("Voce esta na sala de estar, oque deseja fazer? \n \n 1 - Ir para o estudio \n 2 - Ir para a sala de jantar \n 3 - Ir para o quarto \n \n 4 - Investigar \n 5 - Inventário")
+        print("")
+
         acao = input("Escolha qual quer ir: ")
 
         if acao == "1":
@@ -27,6 +29,8 @@ def comodos():
             print("")
             print("Voce entrou no quarto")
         elif acao == "4":
+            print("")
+            print("")
             investigação.investigar(sala_atual) 
         elif acao == "5":
             print("")

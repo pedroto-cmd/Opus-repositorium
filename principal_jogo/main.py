@@ -21,6 +21,7 @@ nao = ["nao", "não", "n"]
 
 inicio = False
 
+print("")
 iniciar = input("deseja iniciar o jogo? sim/s ou não/n? ").lower().strip()
 
 while iniciar not in sim and iniciar not in nao:
@@ -123,7 +124,9 @@ while inicio == True:
             if resposta in sim:
 
                 time.sleep(0.3)
+                print("")
                 print("de preferência, pare de evitar o destino do jogo.😡")
+                print("")
 
                 time.sleep(0.3)
                 print("entrou!!")
@@ -200,7 +203,7 @@ while inicio == True:
     if ver_final in sim:
         progresso.ver_finais(finais)
 
-    inicio = jogo.recomecar()
+    inicio = jogo.recomecar_()
     
 
 
