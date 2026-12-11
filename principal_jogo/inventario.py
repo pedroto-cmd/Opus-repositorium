@@ -1,14 +1,14 @@
 import csv
 from objetos import objetosl
+from pathlib import Path
 
-#csv inventário
+arquivodeinventario = Path(__file__).resolve().parent / "dados"
+arquivo_inv = arquivodeinventario / "inventario.csv"
 
 def salvar_item(id):
-    with open("inventario.csv", mode="a", newline="", encoding="utf-8") as salvarinv:
+    with arquivo_inv.open(mode="a", newline="", encoding="utf-8") as salvarinv:
         escritor = csv.writer(salvarinv)
         escritor.writerow([objetosl[id]["nome"]])
-
-#para o inventário
 
 inventario = []
 
@@ -24,7 +24,7 @@ def pegar_objeto(id):
 #pegar_objeto(6)
 
 def exibir_inv():
-    with open("inventario.csv", mode="r", newline="", encoding="utf-8") as exibirinve:
+    with arquivo_inv.open(mode="r", newline="", encoding="utf-8") as exibirinve:
         escritor = csv.reader(exibirinve)
         print("")
         print("Inventário:")
@@ -32,5 +32,5 @@ def exibir_inv():
         for linha in escritor:
             print(linha[0])
         print("")
-
+  
 exibir_inv()
