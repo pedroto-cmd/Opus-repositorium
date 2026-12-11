@@ -11,8 +11,9 @@ from objetos import objetosl
 import progresso
 from pathlib import Path
 from inventario import exibir_inv, pegar_objeto, salvar_item
+from salas import comodos
 
-arquivodeinventario = Path(__file__).resolve().parent / "dados"
+arquivodeinventario = Path(__file__).resolve().parent.parent / "dados"
 arquivo_inv = arquivodeinventario / "inventario.csv"
 
 sim = ["sim", "s"]
@@ -154,6 +155,8 @@ while inicio == True:
     # CONTINUACAO AQ💯💯💯💯💯,
     if entrou_na_casa == True:
 
+        comodos()
+
         quadro1_dilacerado = objetosl[1]["dilacerado"]
         quadro2_queimado = objetosl[2]["queimado"]
         quadro3_exorcizado = objetosl[3]["exorcizado"]
@@ -173,7 +176,7 @@ while inicio == True:
 
         if resposta in "Ee":
             exibir_inv()
-            
+
         if resposta in "Pp":
             progresso.mostrar_progresso()
 

@@ -2,7 +2,7 @@ import csv
 from objetos import objetosl
 from pathlib import Path
 
-arquivodeinventario = Path(__file__).resolve().parent / "dados"
+arquivodeinventario = Path(__file__).resolve().parent.parent / "dados"
 arquivo_inv = arquivodeinventario / "inventario.csv"
 
 def salvar_item(id):
@@ -32,5 +32,3 @@ def exibir_inv():
         for linha in escritor:
             print(linha[0])
         print("")
-  
-exibir_inv()
