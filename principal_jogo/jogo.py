@@ -32,7 +32,7 @@ def menu():
     print("[6] Sair da exploração")
     print("[7] Interagir com o quadro...")
     print("=-" * 30)
-    opcoes = ["1", "2", "3", "4", "5", "6"]
+    opcoes = ["1", "2", "3", "4", "5", "6", "7"]
     resposta = input("O QUE DESEJA FAZER? ").lower().strip()
 
     while resposta not in opcoes:

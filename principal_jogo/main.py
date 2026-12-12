@@ -9,7 +9,7 @@ import progresso
 from pathlib import Path
 import csv
 import time
-
+import quadro
 
 sim = ["sim", "s"]
 nao = ["nao", "não", "n"]
@@ -208,7 +208,12 @@ while inicio == True:
 
 
             # VERIFICAR FINAL BOM
-
+            elif resposta == "7":
+                indice_final = quadro.interagir_quadro(nome_sala)
+                if indice_final is not None:
+                    finais[indice_final][3] += 1
+                    progresso.salvar_finais(finais)
+                    entrou_na_casa = False
             if(
                 objetos.objetos[1]["dilacerado"] == True
                 and objetos.objetos[2]["queimado"] == True
