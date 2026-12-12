@@ -6,6 +6,8 @@ invpasta = Path(__file__).parent.parent / "dados"
 invarquivo = invpasta / "inventario.csv"
 
 itens = []
+itenscsv = []
+
 def mostrar_inventario():
     print("\n========== INVENTÁRIO ==========")
 
@@ -60,6 +62,8 @@ def ler_invcsv():
     with open (invarquivo, "r", newline="", encoding="utf-8") as arqinv:
         escritor = csv.reader(arqinv)
         for l in arqinv:
-            print(l[0])
+            itenscsv.append(l[0])
+            print(itenscsv)
 
 ler_invcsv()
+
