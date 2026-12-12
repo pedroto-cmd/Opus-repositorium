@@ -54,3 +54,12 @@ def pegar_objeto(id_objeto, sala_atual):
 
 def limpar_inventario():
     itens.clear()
+
+def ler_invcsv():
+
+    with open (invarquivo, "r", newline="", encoding="utf-8") as arqinv:
+        escritor = csv.reader(arqinv)
+        for l in arqinv:
+            print(l[0])
+
+ler_invcsv()
