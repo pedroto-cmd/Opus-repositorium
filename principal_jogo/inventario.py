@@ -1,4 +1,9 @@
 import objetos
+from pathlib import Path
+import csv
+
+invpasta = Path(__file__).parent.parent / "dados"
+invarquivo = invpasta / "inventario.csv"
 
 itens = []
 def mostrar_inventario():
@@ -15,7 +20,7 @@ def mostrar_inventario():
 
     print()
     
-    S = input("sair do inventário: Clique S. ")
+    S = input("sair do inventário: ENTER. ")
     return S
 
    
@@ -42,6 +47,10 @@ def pegar_objeto(id_objeto, sala_atual):
     itens.append(id_objeto)
     objeto["coletavel"] = False
     print(f"Você coletou: {objeto['nome']}!")
+
+    with open (invarquivo, "a", newline="", encoding="utf-8") as arqinv:
+        escritor = csv.writer(arqinv)
+        escritor.writerow([id_objeto])
 
 def limpar_inventario():
     itens.clear()
