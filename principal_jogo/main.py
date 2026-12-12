@@ -6,10 +6,10 @@ import inventario
 import interacao
 import jogo
 import progresso
-
+from pathlib import Path
 import csv
 import time
-from pathlib import Path
+
 
 sim = ["sim", "s"]
 nao = ["nao", "não", "n"]
@@ -188,7 +188,7 @@ while inicio == True:
 
             
             elif resposta == "e":
-                S = None
+                q = None
                 inventario.mostrar_inventario()
                 print("=" * 33)
 

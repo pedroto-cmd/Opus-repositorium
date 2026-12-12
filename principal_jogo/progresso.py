@@ -11,7 +11,6 @@ FINAIS_PADRAO = [
     ["final 2: ", "DESBLOQUEADO! dados: sair casa após queimar os quadros. ", "vezes que conseguiu: ", 0],
 ]
 
-
 #funcao0
 
 def criar_progresso():
@@ -99,7 +98,6 @@ def salvar_finais(finais):
     with open(CAMINHO_FINAIS, "w", newline="", encoding="utf-8") as arquivo:
         escritor = csv.writer(arquivo)
         escritor.writerows(finais)
-
 
 
 def carregar_finais():

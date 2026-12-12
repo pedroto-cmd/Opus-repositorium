@@ -1,17 +1,13 @@
 pygame-ce==2.5.8
 
-§§§ #0
+§§§
 Uma casa abandonada, mas algo te chama a entrar nela, a mansão do pintor, o seu mais antigo familiar, o responsável pela praga de sua vida, o responsável pela morte de sua irmã, o responsável por tudo que sua descendência teve que sofrer.
-
-§§§ #1
+§§§
 puuuxa mas que c- ca- casa abandonada bonita, me faz até gaguejar, e é a mesma de ontem...
-
-§§§ #2
+§§§
 MEU DEUS, ACHO QUE PERDI MINHA IMPRESSORA EPSON SMART ALI DENTRO, MESMO SEM TER NEM ENTRADO!!!!! PRECISO ENTRAR.
-
-§§§ #3
+§§§
 PARABENS, você morreu por uma bala perdida!
-
 Explicação: um tiroteio começou. Você não entrou na casa e morreu por uma bala perdida. Espero que se orgulhe disso.
 
 §§§ #4

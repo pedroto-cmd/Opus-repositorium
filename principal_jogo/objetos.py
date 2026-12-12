@@ -1,6 +1,6 @@
 #programação dos objetos pistas etc
 
-objetos = {
+objetos= {
 
     1: {
         "nome": "Quadro do jovem, com boneco estranho no fundo",
