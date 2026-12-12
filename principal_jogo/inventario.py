@@ -1,7 +1,6 @@
 import objetos
 
 itens = []
-
 def mostrar_inventario():
     print("\n========== INVENTÁRIO ==========")
 
@@ -13,6 +12,13 @@ def mostrar_inventario():
             print(f"{id_objeto} - {objetos.objetos[id_objeto]['nome']}")
 
     print("=" * 33)
+
+    print()
+    
+    S = input("sair do inventário: Clique S. ")
+    return S
+
+   
 
 def pegar_objeto(id_objeto, sala_atual):
     if id_objeto not in objetos.objetos:

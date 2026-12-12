@@ -126,7 +126,7 @@ while inicio == True:
                 entrou_na_casa = True
 
             elif resposta in nao:
-                time.sleep(0.3)
+                time.sleep(0.7)
                 print("=-" * 30)
                 time.sleep(2)
 
@@ -160,55 +160,48 @@ while inicio == True:
         sala_atual = salas.sala_inicial
 
         while entrou_na_casa == True:
-
             nome_sala = salas.salas[sala_atual]
-
             print("\nVocê está em:", nome_sala)
-
             resposta = jogo.menu()
 
 
             # INVESTIGAR SALA
 
             if resposta == "i":
-
                 investigação.investigar(nome_sala)
-
                 salas.investigar_sala(sala_atual)
 
 
             # UTILIZAR ITEM
 
             elif resposta == "u":
-
                 interacao.interagir(nome_sala)
 
 
             # MUDAR DE CÔMODO
 
             elif resposta == "m":
-
                 sala_atual = salas.comodos(sala_atual)
 
 
             # VER INVENTÁRIO
 
+            
             elif resposta == "e":
-
+                S = None
                 inventario.mostrar_inventario()
+                print("=" * 33)
 
 
             # VER PROGRESSO
 
             elif resposta == "p":
-
                 progresso.mostrar_progresso()
 
 
             # SAIR DA EXPLORAÇÃO
 
             elif resposta == "q":
-
                 entrou_na_casa = False
 
 
@@ -219,24 +212,20 @@ while inicio == True:
                 and objetos.objetos[2]["queimado"] == True
                 and objetos.objetos[3]["exorcizado"] == True
             ):
+                time.sleep(1)
+                print("E então, a porta se abre, e você sente uma leveza, sente que será livre para sempre! Como um pássaro ao voar pela primeira vez após ser liberto de sua gaiola.")
 
+                time.sleep(4)
+                print("Mas, ao sair. na verdade não era o que parecia...")
+
+                time.sleep(2)
                 print(partes[20])
-
                 time.sleep(4)
 
                 print("PARABÉNS, VOCÊ GANHOU O JOGO COM O FINAL BOM!")
-
                 finais[1][3] += 1
-
                 progresso.salvar_finais(finais)
-
                 entrou_na_casa = False
-
-        
-        #final_principal:#
-
-        # quando a história continuar, troque isto pela lógica da casa. deixa isso no final
-
 
 
 #===========================RECOMECAR===========================#

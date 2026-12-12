@@ -6,7 +6,7 @@ nao = ["nao", "não", "n"]
 import time
 
 inicio = True
-def recomecar_():
+def recomecar():
     time.sleep(1)
     print("deseja recomeçar do zero?")
     
@@ -18,7 +18,7 @@ def recomecar_():
     if recomecar in nao:
         print("JOGO ENCERRADO. OBRIGADO POR JOGAR!")
         return False
-    else:
+    elif recomecar in sim:
         return True
 
 
