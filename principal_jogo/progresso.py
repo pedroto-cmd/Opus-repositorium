@@ -62,6 +62,8 @@ def mostrar_progresso():
 
     print("=" * 91)
     print()
+    S = input("digite S para voltar ao menu. ")
+    return S
 
 #funcao4.1 - colocar dentro da funcao sala atual de joao. objetivo: ver visitar.
 def progresso_visita(progresso, sala_atual):

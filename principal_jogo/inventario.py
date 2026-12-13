@@ -1,5 +1,8 @@
 import objetos
 
+sim = ["sim", "s"]
+nao = ["nao", "não", "n"]
+
 itens = []
 def mostrar_inventario():
     print("\n========== INVENTÁRIO ==========")
@@ -20,28 +23,46 @@ def mostrar_inventario():
 
    
 
-def pegar_objeto(id_objeto, sala_atual):
-    if id_objeto not in objetos.objetos:
-        print("Esse objeto não existe.")
-        return
+def pegar_objeto(id_objeto, local):
 
-    objeto = objetos.objetos[id_objeto]
+    sair = False
+    while sair == False:
 
-    if objeto["sala"] != sala_atual:
-        print("Esse objeto não pertence a esta sala.")
-        return
+        objet = objetos.objets()
 
-    if id_objeto in itens:
-        print("Você já possui esse objeto.")
-        return
+        if id_objeto not in objetos.objetos:
+            print("Esse objeto não existe.")
+            return
 
-    if objeto["coletavel"] == False:
-        print("Você não pode coletar esse objeto.")
-        return
+        if objet[id_objeto]["oculto"] == True:
+            return print("esse objeto não existe pae")
 
-    itens.append(id_objeto)
-    objeto["coletavel"] = False
-    print(f"Você coletou: {objeto['nome']}!")
+        if objet[id_objeto]["oculto"] == False:
+        
+            objeto = objetos.objets[id_objeto]
 
-def limpar_inventario():
-    itens.clear()
+            if objeto["local"] != local:
+                print("Esse objeto não pertence a esta sala.")
+                return
+
+            if id_objeto in itens:
+                print("Você já possui esse objeto.")
+                return
+
+            if objeto["coletavel"] == False:
+                print("Você não pode coletar esse objeto.")
+                return
+
+            itens.append(id_objeto)
+            objeto["coletavel"] = False
+            print(f"Você coletou: {objeto['nome']}!")
+
+        para = input("Parar de pegar objetos do local sim ou não, jovem? ")
+        while para not in sim and para not in nao: 
+            para = input("para de pegar objetos do local s/n? ")
+
+        if para in sim:
+            sair == False
+        else: 
+            sair == True
+

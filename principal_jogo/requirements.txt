@@ -1,7 +1,7 @@
 pygame-ce==2.5.8
 
 §§§
-Uma casa abandonada, mas algo te chama a entrar nela, a mansão do pintor, o seu mais antigo familiar, o responsável pela praga de sua vida, o responsável pela morte de sua irmã, o responsável por tudo que sua descendência teve que sofrer.
+Uma casa abandonada, mas algo te chama a entrar nela. A mansão do pintor, o seu antigo familiar, o responsável pela praga de sua vida, e pela praga de sua irmã, o responsável por tudo que sua descendência teve que sofrer.
 §§§
 puuuxa mas que c- ca- casa abandonada bonita, me faz até gaguejar, e é a mesma de ontem...
 §§§
@@ -11,9 +11,11 @@ PARABENS, você morreu por uma bala perdida!
 Explicação: um tiroteio começou. Você não entrou na casa e morreu por uma bala perdida. Espero que se orgulhe disso.
 
 §§§ #4
-Uma casa abandonada, mas algo te chama a entrar nela, a mansão do pintor, o seu mais antigo familiar, o responsável pela praga de sua vida, o responsável pela morte de sua irmã, o responsável por tudo que sua descendência teve que sofrer.
-Quando criança, seu pai, um famoso avaliador de artes, já tinha te falado do pintor, falava de uma maldição centenária e sobre todas as desgraças que o maldito causou, porem estranhamente, ele parecia obsecado por suas pinturas, como se apenas elas existissem
-Isso ate ele abandonar sua familia, e de repente querer entrar se torna uma obsessão... Voce sente uma estranha nostalgia, como se você sempre tivesse vivido nesse lugar.
+e de repente... Voce sente uma estranha nostalgia, como se você sempre tivesse vivido neste lugar. E se lembra--
+
+Quando criança, você ouvia seu pai, um famoso pintor, falar de uma maldição centenária e sobre todas as desgraças que O Maldito causou à seu primo. Porém, passado alguns anos estranhamente ele passou a ser igual ao que descrevia seu amigo. Deliberadamente, seu pai ficou obcecado pelas próprias artes, não deixava ninguém chegar perto delas, tinha medo de elas serem destruídas. Ele me abandonou como pai, abandonou minha irmã, a mãe, e à toda família, e desde então somos marcados apenas por pragas.
+
+
 
 §§§ #5
 1 - O COMEÇO.
@@ -33,9 +35,7 @@ Um quarto extremamente imundo, cheio de quadros cobertos por teias de aranha e t
 Voce encontra uma gaveta, ela esta trancada, uma chave pequena é nescessaria, você tira o pano em cima do quadro, uma face demoníaca se revela, não é possível acreditar que seu antigo familiar tenha desenhado algo tão horrível, uma criatura de tinta, mas a tinta parece sangue, e o sangue parece lamento.
 
 §§§ #9
-=== / TER A CHAVE / ===
-Voce coloca a chave na gaveta, encontra um isqueiro (Voce adiquiriu "isqueiro") e uma pequena folha de um diario hoje ja destruido;
-"Minha familia morreu hoje queimada, maldita maldição que percorre meu sangue, maldito diabo cruel, cujo amaldiçou a carne da minha carne, e as mentes do futuro, minha irreponsabilidade trouxe minha gloria, mas tirou minha familia, maldito seja o dia, que eu sonhei, e desisti de meus sonhos, agora, velho e corcunda, sirvo apenas para queimar, nas mais profundas brasas do inferno, queimar ate meus ossos se carbonizarem, e ate minha grisalha barba se tornar apenas pó"
+"maldita maldição que percorre meu sangue, maldito diabo cruel, cujo amaldiçou a carne da minha carne, e as mentes do futuro, minha irreponsabilidade trouxe minha gloria, mas tirou minha familia, maldito seja o dia, que eu sonhei, e desisti de meus sonhos, agora. velho e corcunda, sirvo apenas para queimar, queimar ate meus ossos se carbonizarem, e ate minha grisalha barba se tornar apenas pó"
 
 §§§ #10
 === / DESTRUIR O QUADRO COM A CRUZ / ===
@@ -43,7 +43,7 @@ A cruz sagrada perfura o quadro, o diabo se contorce e se desmancha em sua frent
 
 §§§ #11
 === / QUARTO / ===
-O quarto é sujo igual a todos os outros, a cama parece confortavel, e tem um relogio antigo, os ponteiros estão parados a meia noite.
+O quarto é sujo igual a todos os outros, a cama parece confortavel.
 Tem um quadro de um jovem homem na cabiçeira da cama.
 
 §§§ #12
@@ -67,16 +67,11 @@ A porta do relogio se abre, mostrando um boneco de pano de um marinheiro, e uma 
 Voce tranca o boneco e no quarto, voce tranca a porta, um estrondo insurdecedor é ouvido, quase como se demonios do inferno lutassem para saber quem é o pior, ao abrir o quarto, o boneco esta destruido, rasgasdo ao meio, porem a tinta do jovem esta espalahda pelo quarto, a tinta apresenta uma cor semelhante a sangue.
 
 §§§ #16
-=== / SALA DE JANTAR / ===
-A sala esta com mofo e comida podre, algumas carnes voce questiona de onde veio, na frente da grande mesa de jantar, tem um quadro de um velho, e diversos armarios em volta, a maioria trancado.
-
 §§§ #17
-=== / INVESTIGAR / ===
-Ao investigar, os armarios não trancados apenas tem carne apodrescida, porem, vasculhando, voce encontra uma pequena passagem em volta de um armario com... livros? Porem não tem a menor ideia de como abrir, voce encontra um pedaço de uma carta escrita; "10 horas e 25 minutos, foi a hora que nasci, a hora mais amaldiçoada que minha familia teve"
 
 §§§ #18
 === / Abrir a passagem / ===
-Voce puxa o livro amarelo no canto direito da estante, ao puxar o livro, voce abre uma passagem secreta, é uma pequena capela, agora voce entende onde a riqueza daquele homem estava, a capela é feita de ouro, porem exibe diversos simbolos irreconheciveis, olhar para eles lhe faz sentir coisas inesplicaveis, uma loucura tenta te consumir a orar, mas orar para quem? não importa, voce não sucumbe, voce encontra porem um cruxifixo em cima do altar, e uma pequena caixa de madeira, ao abrir, uma carta;
+Voce puxa o livro amarelo no canto direito da estante, ao puxar o livro, voce abre uma passagem secreta, é uma pequena capela, agora voce entende onde a riqueza daquele homem estava, a capela é feita de ouro, porem exibe diversos simbolos irreconheciveis, olhar para eles lhe faz sentir coisas inexplicaveis. Voce encontra porem um cruxifixo em cima do altar, e uma pequena caixa de madeira, ao abrir, uma carta;
 
 §§§ #19
 
