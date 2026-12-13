@@ -9,7 +9,7 @@ import progresso
 from pathlib import Path
 import csv
 import time
-
+import quadro
 
 sim = ["sim", "s"]
 nao = ["nao", "não", "n"]
@@ -22,7 +22,7 @@ while iniciar not in sim and iniciar not in nao:
     iniciar = input("DIGITE SIM (S) OU NÃO (N). ").lower().strip()
 
 if iniciar in sim:
-    print("pode iniciar😇")
+    print("pode iniciar")
     inicio = True
 
 else:
@@ -167,27 +167,27 @@ while inicio == True:
 
             # INVESTIGAR SALA
 
-            if resposta == "i":
+            if resposta == "1":
                 investigação.investigar(nome_sala)
                 salas.investigar_sala(sala_atual)
 
 
             # UTILIZAR ITEM
 
-            elif resposta == "u":
+            elif resposta == "2":
                 interacao.interagir(nome_sala)
 
 
             # MUDAR DE CÔMODO
 
-            elif resposta == "m":
+            elif resposta == "3":
                 sala_atual = salas.comodos(sala_atual)
 
 
             # VER INVENTÁRIO
 
             
-            elif resposta == "e":
+            elif resposta == "4":
                 q = None
                 inventario.mostrar_inventario()
                 print("=" * 33)
@@ -195,28 +195,35 @@ while inicio == True:
 
             # VER PROGRESSO
 
-            elif resposta == "p":
+            elif resposta == "5":
                 progresso.mostrar_progresso()
 
 
             # SAIR DA EXPLORAÇÃO
 
-            elif resposta == "q":
+            elif resposta == "6":
                 entrou_na_casa = False
+
+            # OBSERVAR O QUADRO
 
 
             # VERIFICAR FINAL BOM
-
-            if (
+            elif resposta == "7":
+                indice_final = quadro.interagir_quadro(nome_sala)
+                if indice_final is not None:
+                    finais[indice_final][3] += 1
+                    progresso.salvar_finais(finais)
+                    entrou_na_casa = False
+            if(
                 objetos.objetos[1]["dilacerado"] == True
                 and objetos.objetos[2]["queimado"] == True
                 and objetos.objetos[3]["exorcizado"] == True
             ):
                 time.sleep(1)
-                print("E então, a porta se abre, e você sente uma leveza, sente que será livre para sempre! Como um pássaro ao voar pela primeira vez após ser liberto de sua gaiola.")
+                print("Voce destruiu tudo... ao voltar para a casa, olhar para a janela parece um pesadelo, algo ainda esta la no seu quintal, deitado no sofa, a unica coisa que voce sente é... calma? voce apenas encara tranquilamente o ser, porem ele não lhe encara de volta")
 
                 time.sleep(4)
-                print("Mas, ao sair. na verdade não era o que parecia...")
+                print("Voce conseguiu acabar com a amaldição do resto de sua descendencia, porem não acabou com a sua propria praga.")
 
                 time.sleep(2)
                 print(partes[20])

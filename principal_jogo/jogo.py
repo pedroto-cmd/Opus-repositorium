@@ -24,25 +24,26 @@ def recomecar():
 
 def menu():
     print("\n========== MENU ==========")
-    print("[I] Investigar sala")
-    print("[U] Utilizar um item")
-    print("[M] Mudar de cômodo")
-    print("[E] Ver inventário")
-    print("[P] Ver progresso")
-    print("[Q] Sair da exploração")
-
+    print("[1] Investigar sala")
+    print("[2] Utilizar um item")
+    print("[3] Mudar de cômodo")
+    print("[4] Ver inventário")
+    print("[5] Ver progresso")
+    print("[6] Sair da exploração")
+    print("[7] Interagir com o quadro...")
     print("=-" * 30)
-    opcoes = ["i", "u", "m", "e", "p", "q"]
+    opcoes = ["1", "2", "3", "4", "5", "6", "7"]
     resposta = input("O QUE DESEJA FAZER? ").lower().strip()
 
     while resposta not in opcoes:
         print("Opção inválida.")
-        print("[I] Investigar sala")
-        print("[U] Utilizar um item")
-        print("[M] Mudar de cômodo")
-        print("[E] Ver inventário")
-        print("[P] Ver progresso")
-        print("[Q] Sair da exploração")
+        print("[1] Investigar sala")
+        print("[2] Utilizar um item")
+        print("[3] Mudar de cômodo")
+        print("[4] Ver inventário")
+        print("[5] Ver progresso")
+        print("[6] Sair da exploração")
+        print("[7] Interagir com o quadro")
         print("=-" * 30)
 
         resposta = input("O QUE DESEJA FAZER? ").lower().strip()
