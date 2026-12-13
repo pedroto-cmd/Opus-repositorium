@@ -1,4 +1,132 @@
-13: {
+#programação dos objetos pistas etc
+#
+# "sala"  -> cômodo onde o objeto está (igual ao nome em salas.salas)
+# "local" -> lugar dentro do cômodo (sofa, relogio, cama...) — é o mesmo "local" usado na investigação
+# "oculto" -> True = o jogador ainda não vê o objeto
+# "so_com_oculos" -> aparece quando o jogador tem os óculos (id 21)
+# "documento" -> dá para ler
+#
+# objets() CRIA um dicionário novo com todos os objetos.
+# O jogo usa UM dicionário só, guardado em "objetos" (logo abaixo), senão
+# tudo que o jogador mudasse seria perdido. Todo mundo usa objetos.objetos.
+
+def objets():
+    objetos = {
+
+        1: {
+            "nome": "Quadro do jovem, com boneco estranho no fundo",
+            "descricao": "Tem um quadro de um jovem homem na cabiçeira da cama, seus olhos e sorrissos trazem uma esperança que voce sente ja ter perdido a muitos anos...",
+            "sala": "quarto",
+            "local": "quadrojovem",
+            "coletavel": False,
+            "dilacerado": False,
+            "oculto": False
+        },
+    
+        2: {
+            "nome": "Quadro do velho",
+            "descricao": "Um quadro de um velho corcunda, parece ser o pintor, ele tem um olhar extremamente melancolico, voce sente que é um homem que ja perdeu tudo...",
+            "sala": "sala de jantar",
+            "local": "quadrovelho",
+            "coletavel": False,
+            "queimado": False,
+            "oculto": False
+        },
+
+        3: {
+            "nome": "Quadro do diabo",
+            "descricao": "Uma criatura de tinta, mas a tinta parece sangue, e o sangue parece lamento, voce sente um estranho calafrio so de olhar, voce quer evitar ao maximo olhar essa coisa...",
+            "sala": "estudio",
+            "local": "quadrodiabo",
+            "coletavel": False,
+            "exorcizado": False,
+            "oculto": False
+        },
+
+        4: {
+            "nome": "crucifixo",
+            "descricao": "Uma cruz sagrada. Parece ser a única coisa pura nesta casa.",
+            "sala": "estudio",
+            "local": "violino_trionto",
+            "coletavel": True,
+            "oculto": True            # aparece quando o cubo maldito é destruído
+        },
+
+        5: {
+            "nome": "boneco",
+            "descricao": "Um boneco de pano de um marinheiro.",
+            "sala": "sala de estar",
+            "local": "relogio",
+            "coletavel": True,
+            "oculto": True            # aparece quando acerta a hora do relógio
+        },
+
+        6: {
+            "nome": "isqueiro",
+            "descricao": "Ainda tem fogo nele.",
+            "sala": "estudio",
+            "local": "gaveta",
+            "coletavel": True,
+            "oculto": True            # aparece quando a gaveta é aberta
+        },
+
+        7: {
+            "nome": "sofá esbagaçado de cor vermelha",
+            "descricao": "um sofá frágil, parece que vai se rasgar.",
+            "sala": "sala de estar",
+            "local": "sofa",
+            "coletavel": False,
+            "sofa aberto": False,
+            "oculto": False
+        },
+
+        8: {
+            "nome": "tesoura funcional",
+            "descricao": "excelente para rasgar coisas.",
+            "sala": "sala de jantar",
+            "local": "baixo_mesa",
+            "coletavel": True,
+            "oculto": False
+        },
+
+        9: {
+            "nome": "jornal - Titulo: O pintor Doente",
+            "descricao": "O pintor famoso Lamine Beiçola morreu hoje em 1935, seu corpo foi encontrado no seu estudio, a frente de um quadro confinado em seu estudio. Uma corda envolvia seu pescoço. O artista morreu sozinho e com suspeitas de possuir esquizofrenia, segundo conhecidos, apos a morte de parentes, ele começara a dialogar com criaturas que não existem",
+            "sala": "sala de estar",
+            "local": "sofa",
+            "coletavel": False,
+            "documento": True,
+            "oculto": False
+        },
+
+        10: {
+            "nome": "O GRANDE RELÓGIO DE PEDESTAL",
+            "descricao": "Um relogio muito antigo e luxuoso, vindo de Budapeste. ao bater levemente em sua madeira você percebe que ele é oco",
+            "sala": "sala de estar",
+            "local": "relogio",
+            "coletavel": False,
+            "oculto": False
+        },
+
+        11: {
+            "nome": "parede",
+            "sala": "sala de estar",
+            "local": "parede",
+            "explodida": False,
+            "coletavel": False,
+            "oculto": False
+        },
+
+        12: {
+            "nome": "chave em formato de labirinto",
+            "descricao": "isso é do outro lado",
+            "sala": "sala de estar",
+            "local": "sofa",
+            "coletavel": True,
+            "oculto": True            # aparece quando corta o sofá com a tesoura
+        },
+
+       13: {
             "nome": "gaveta com uma fechadura em formato de labirinto",
             "sala": "estudio",
             "local": "gaveta",
