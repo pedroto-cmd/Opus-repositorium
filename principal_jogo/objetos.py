@@ -1,177 +1,98 @@
-#programação dos objetos pistas etc
-def objets():
-    objetos= {
-
-        1: {
-            "nome": "Quadro do jovem, com boneco estranho no fundo",
-            "local": "quadrojovem",
-            "coletavel": False,
-            "dilacerado": False,
-            "oculto": False
-        },
-
-        2: {
-            "nome": "Quadro do velho",
-            "sala": "quadrovelho",
-            "coletavel": False,
-            "queimado": False,
-            "oculto": False
-        },
-
-        3: {
-            "nome": "Quadro do diabo",
+13: {
+            "nome": "gaveta com uma fechadura em formato de labirinto",
             "sala": "estudio",
-            "coletavel": False,
-            "exorcizado": False,
-            "oculto": False
-        },
-
-        4: {
-            "nome": "crucifixo",
-            "sala": "violino_trionto",
-            "coletavel": True,
-            "oculto": True
-        },
-
-        5: {
-            "nome": "boneco",
-            "local": "relogio",
-            "coletavel": True,
-            "oculto": True
-        },
-
-        6: {
-            "nome": "isqueiro",
-            "local": "gaveta",
-            "coletavel": True,
-            "oculto": True
-        },
-
-        7: {
-            "nome": "sofá esbagaçado de cor vermelha",
-            "descricao": "um sofá frágil, parece que vai se rasgar.",
-            "sala": "sala de estar",
-            "local": "sofa",
-            "coletavel": False,
-            "sofa aberto": False,
-            "oculto": False
-        },
-
-        8: {
-            "nome": "tesoura funcional",
-            "sala": "sala de estar",
-            "local": "baixo_mesa",
-            "coletavel": True,
-            "oculto": False,
-            "descricao": "excelente para rasgar coisas."
-        },
-
-        9: {
-            "nome": "jornal - Titulo: O pintor Doente",
-            "descricao": "O pintor famoso Lamine Beiçola morreu hoje em 1935, seu corpo foi encontrado no seu estudio, afrente de um quadro confinado em seu estudio. Uma corda envolvia seu pescoço. O artista morreu sozinho e comsuspeitas de possuir escrizofenia, segundo conhecidos, apos a morte de parentes, ele começara e dialogar comcriaturas que não existem",
-            "local": "sofa",
-            "coletável": False,
-            "oculto": False
-        },
-
-        10: {
-            "nome": "O GRANDE RELÓGIO DE PEDESTAL",
-            "descricao": "Um relogio muito antigo e luxuoso, vindo de Budapeste. ao bater levemente em sua madeira vocepercebe que ele é oco",
-            "coletavel": False,
-            "oculto": False
-        },
-
-        11: {
-            "nome": "parede",
-            "local": "parede",
-            "explodida": False,
-            "coletavel": False,
-            "oculto": False
-        },
-
-        12: {
-            "nome": "chave em literal formado de labirinto",
-            "descricao": "isso é do outro lado",
-            "local": "sofá",
-            "coletavel": True,
-            "oculto": True
-        },
-
-        13: {
-            "nome": "gaveta com uma fechadura literal em formato de labirinto",
             "local": "gaveta",
             "coletavel": False,
+            "aberta": False,
             "oculto": False
         },
 
         14: {
             "nome": "Novril. A bula contém uma nota.",
-            "descricao": "Sou o último suspiro de hoje, a última marca antes que tudo volte ao início, mas ainda nãopertenço ao amanhã. Sou um único traço para pertencer ao norte absoluto, mas ao chegar, serei o menor no mostrador. O que sou?",
-            "oculto": True,
+            "descricao": "Sou o último suspiro de hoje, a última marca antes que tudo volte ao início, mas ainda não pertenço ao amanhã. Sou um único traço para pertencer ao norte absoluto, mas ao chegar, serei o menor no mostrador. O que sou?",
+            "sala": "quarto",
+            "local": "cama",
             "coletavel": False,
-            "local": "cama"
+            "documento": True,
+            "oculto": False
         },
 
         15: {
             "nome": "pote com ácido nítrico",
             "descricao": "Deve derreter coisas difíceis de abrir.",
-            "oculto": False,
+            "sala": "quarto",
+            "local": "baixo_cama",
             "coletavel": True,
-            "local": "baixo_cama"
+            "oculto": False
         },
 
         16: {
             "nome": "mesa de jantar",
+            "descricao": "A mesa que o pintor comia, dá até para ver marcas de mordida na mesa. Está meio mofada, mas estranhamente tem uma comida conservada. Que preste, parece que só tem uma carta.",
+            "sala": "sala de jantar",
             "local": "mesa_janta",
-            "coletavel": False, 
-            "oculto": False,
-            "descricao": "A mesa que o pintor comia, dá até para ver marcas de mordida na mesa. Está meio mofada, mas estranhamente tem uma comida conservada. Que preste, parece que só tem uma carta."
+            "coletavel": False,
+            "oculto": False
         },
 
-        17:{
+        17: {
             "nome": "Carta ao diabo",
-            "descricao": "maldita maldição que percorre meu sangue, maldito diabo cruel, cujo amaldiçou a carne da minha carne e as mentes do futuro, minha irreponsabilidade trouxe minha gloria, mas tirou minha familia, maldito seja o dia, que eu sonhei, e desisti de meus sonhos, agora. velho e corcunda, sirvo apenas para queimar, queimar ate meus ossos se carbonizarem, e ate minha grisalha barba se tornar apenas pó",
+            "descricao": "maldita maldição que percorre meu sangue, maldito diabo cruel, cujo amaldiçou a carne da minha carne, minha irreponsabilidade trouxe minha gloria, mas tirou minha familia, maldito seja o dia, que eu sonhei, e desisti de meus sonhos, agora. velho e corcunda, sirvo apenas para queimar!",
+            "sala": "sala de jantar",
             "local": "mesa_janta",
+            "coletavel": False,
+            "documento": True,
+            "oculto": False
         },
 
         18: {
             "nome": "carta ao dormir",
-            "descricao": "",
-            "oculto": False,
+            "descricao": "'Tinta, tinta, tinta, demonio da tinta, pega essa criança, que tem medo que a sinta' Voce não consegue ler o resto, parece ter sido rasgada dessesperadamente...",          # TODO: escrever o texto da carta
+            "sala": "quarto",
+            "local": "baixo_cama",
             "coletavel": False,
-            "local": "baixo_cama"
+            "documento": True,
+            "oculto": False
         },
 
         19: {
             "nome": "agulha",
-            "descricao": "uma agulha afiada, porém parece sagrada",
+            "descricao": "uma agulha afiada, porém parece sagrada, voce sente ate mesmo que foi a agulha que costurou as roupas de Gabriel antes de derrubar o djabo",
+            "sala": "sala de jantar",
+            "local": "baixo_mesa",
+            "coletavel": True,
             "oculto": True,
-            "coletavel": True,  
-            "local": "baixo_mesa"
+            "so_com_oculos": True     # só aparece com os óculos
         },
-
 
         20: {
             "nome": "carta do atêlie",
-            "descricao": "",
+            "descricao": "Meus quadro finalmente tão vendendo! desde que eu fiz aquilo! eu me sinto sujo... mas ao mesmo tempo glorificado! ontem porem, uma carta, não! um cantigo sobre um tao de demonio da tinta apareceu embaixo da minha cama... fiquei com medo e rasguei o mais rapido possivel!",          # TODO: escrever o texto da carta
+            "sala": "estudio",
             "local": "mesa_estudio",
             "coletavel": False,
+            "documento": True,
             "oculto": False
         },
 
         21: {
             "nome": "óculos da realidade invertida",
-            "local": "gaveta",
             "descricao": "Permite ver aquilo que o mortal não deveria ver.",
+            "sala": "estudio",
+            "local": "gaveta",
             "coletavel": True,
-            "oculto": True
+            "oculto": True            # aparece quando a gaveta é aberta
         },
 
         22: {
             "nome": "Cubo Maldito",
+            "descricao": "Um cubo com olhos humanos que se mexem.",
+            "sala": "estudio",
             "local": "violino_trionto",
-            "coletavel": True,
-            "oculto": True
+            "coletavel": False,
+            "destruido": False,
+            "oculto": True,
+            "so_com_oculos": True     # só aparece com os óculos
         }
 
     }
@@ -179,180 +100,5 @@ def objets():
     return objetos
 
 
-
-
-objetos= {
-
-    1: {
-        "nome": "Quadro do jovem, com boneco estranho no fundo",
-        "local": "quadrojovem",
-        "coletavel": False,
-        "dilacerado": False,
-        "oculto": False
-    },
-
-    2: {
-        "nome": "Quadro do velho",
-        "sala": "quadrovelho",
-        "coletavel": False,
-        "queimado": False,
-        "oculto": False
-    },
-
-    3: {
-        "nome": "Quadro do diabo",
-        "sala": "estudio",
-        "coletavel": False,
-        "exorcizado": False,
-        "oculto": False
-    },
-
-    4: {
-        "nome": "crucifixo",
-        "sala": "violino_trionto",
-        "coletavel": True,
-        "oculto": True
-    },
-
-    5: {
-        "nome": "boneco",
-        "local": "relogio",
-        "coletavel": True,
-        "oculto": True
-    },
-
-    6: {
-        "nome": "isqueiro",
-        "local": "gaveta",
-        "coletavel": True,
-        "oculto": True
-    },
-
-    7: {
-        "nome": "sofá esbagaçado de cor vermelha",
-        "descricao": "um sofá frágil, parece que vai se rasgar.",
-        "sala": "sala de estar",
-        "local": "sofa",
-        "coletavel": False,
-        "sofa aberto": False,
-        "oculto": False
-    },
-
-    8: {
-        "nome": "tesoura funcional",
-        "sala": "sala de estar",
-        "local": "baixo_mesa",
-        "coletavel": True,
-        "oculto": False,
-        "descricao": "excelente para rasgar coisas."
-    },
-
-    9: {
-        "nome": "jornal - Titulo: O pintor Doente",
-        "descricao": "O pintor famoso Lamine Beiçola morreu hoje em 1935, seu corpo foi encontrado no seu estudio, afrente de um quadro confinado em seu estudio. Uma corda envolvia seu pescoço. O artista morreu sozinho e comsuspeitas de possuir escrizofenia, segundo conhecidos, apos a morte de parentes, ele começara e dialogar comcriaturas que não existem",
-        "local": "sofa",
-        "coletável": False,
-        "oculto": False
-    },
-
-    10: {
-        "nome": "O GRANDE RELÓGIO DE PEDESTAL",
-        "descricao": "Um relogio muito antigo e luxuoso, vindo de Budapeste. ao bater levemente em sua madeira vocepercebe que ele é oco",
-        "coletavel": False,
-        "oculto": False
-    },
-
-    11: {
-        "nome": "parede",
-        "local": "parede",
-        "explodida": False,
-        "coletavel": False,
-        "oculto": False
-    },
-
-    12: {
-        "nome": "chave em literal formado de labirinto",
-        "descricao": "isso é do outro lado",
-        "local": "sofá",
-        "coletavel": True,
-        "oculto": True
-    },
-
-    13: {
-        "nome": "gaveta com uma fechadura literal em formato de labirinto",
-        "local": "gaveta",
-        "coletavel": False,
-        "oculto": False
-    },
-
-    14: {
-        "nome": "Novril. A bula contém uma nota.",
-        "descricao": "Sou o último suspiro de hoje, a última marca antes que tudo volte ao início, mas ainda nãopertenço ao amanhã. Sou um único traço para pertencer ao norte absoluto, mas ao chegar, serei o menor no mostrador. O que sou?",
-        "oculto": True,
-        "coletavel": False,
-        "local": "cama"
-    },
-
-    15: {
-        "nome": "pote com ácido nítrico",
-        "descricao": "Deve derreter coisas difíceis de abrir.",
-        "oculto": False,
-        "coletavel": True,
-        "local": "baixo_cama"
-    },
-
-    16: {
-        "nome": "mesa de jantar",
-        "local": "mesa_janta",
-        "coletavel": False, 
-        "oculto": False,
-        "descricao": "A mesa que o pintor comia, dá até para ver marcas de mordida na mesa. Está meio mofada, mas estranhamente tem uma comida conservada. Que preste, parece que só tem uma carta."
-    },
-
-    17:{
-        "nome": "Carta ao diabo",
-        "descricao": "maldita maldição que percorre meu sangue, maldito diabo cruel, cujo amaldiçou a carne da minha carne e as mentes do futuro, minha irreponsabilidade trouxe minha gloria, mas tirou minha familia, maldito seja o dia, que eu sonhei, e desisti de meus sonhos, agora. velho e corcunda, sirvo apenas para queimar, queimar ate meus ossos se carbonizarem, e ate minha grisalha barba se tornar apenas pó",
-        "local": "mesa_janta",
-    },
-
-    18: {
-        "nome": "carta ao dormir",
-        "descricao": "",
-        "oculto": False,
-        "coletavel": False,
-        "local": "baixo_cama"
-    },
-
-    19: {
-        "nome": "agulha",
-        "descricao": "uma agulha afiada, porém parece sagrada",
-        "oculto": True,
-        "coletavel": True,  
-        "local": "baixo_mesa"
-    },
-
-
-    20: {
-        "nome": "carta do atêlie",
-        "descricao": "",
-        "local": "mesa_estudio",
-        "coletavel": False,
-        "oculto": False
-    },
-
-    21: {
-        "nome": "óculos da realidade invertida",
-        "local": "gaveta",
-        "descricao": "Permite ver aquilo que o mortal não deveria ver.",
-        "coletavel": True,
-        "oculto": True
-    },
-
-    22: {
-        "nome": "Cubo Maldito",
-        "local": "violino_trionto",
-        "coletavel": True,
-        "oculto": True
-    }
-
-}
+# o dicionário que o jogo usa (criado uma vez). Para recomeçar o jogo: objetos.objetos = objetos.objets()
+objetos = objets()

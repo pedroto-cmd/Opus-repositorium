@@ -1,4 +1,6 @@
 import objetos
+import progresso
+import salas
 from pathlib import Path
 import csv
 
@@ -9,7 +11,21 @@ sim = ["sim", "s"]
 nao = ["nao", "não", "n"]
 
 itens = []
-itenscsv = []
+
+
+def objeto_visivel(id_objeto):
+    # True se o jogador consegue ver o objeto agora
+    objeto = objetos.objetos[id_objeto]
+
+    if objeto["oculto"] == False:
+        return True
+
+    # objetos que só aparecem com os óculos (id 21)
+    if "so_com_oculos" in objeto and objeto["so_com_oculos"] == True and 21 in itens:
+        return True
+
+    return False
+
 
 def mostrar_inventario():
     print("\n========== INVENTÁRIO ==========")
@@ -24,71 +40,75 @@ def mostrar_inventario():
     print("=" * 33)
 
     print()
-    
+
     S = input("sair do inventário: ENTER. ")
     return S
 
-   
 
-def pegar_objeto(id_objeto, local):
 
-    sair = False
-    while sair == False:
+def pegar_objeto(sala_atual, local):
+    # lista o que dá para pegar NESSE local da sala e pega o que o jogador escolher
+    nome_sala = salas.salas[sala_atual]
+    pegaveis = []
 
-        objet = objetos.objets()
+    for id_objeto in objetos.objetos:
+        objeto = objetos.objetos[id_objeto]
 
-        if id_objeto not in objetos.objetos:
-            print("Esse objeto não existe.")
-            return
+        if objeto["sala"] == nome_sala and objeto["local"] == local:
+            if objeto["coletavel"] == True and objeto_visivel(id_objeto) == True:
+                pegaveis.append(id_objeto)
 
-        if objet[id_objeto]["oculto"] == True:
-            return print("esse objeto não existe pae")
+    if len(pegaveis) == 0:
+        print("Não há nada para pegar aqui.")
+        return
 
-        if objet[id_objeto]["oculto"] == False:
-        
-            objeto = objetos.objets[id_objeto]
+    print("\nO que deseja pegar?")
+    for id_objeto in pegaveis:
+        print(f"{id_objeto} - {objetos.objetos[id_objeto]['nome']}")
+    print("0 - Cancelar")
 
-            if objeto["local"] != local:
-                print("Esse objeto não pertence a esta sala.")
-                return
+    escolha = input("Digite o número do objeto: ").strip()
 
-            if id_objeto in itens:
-                print("Você já possui esse objeto.")
-                return
+    if escolha == "0":
+        return
 
-            if objeto["coletavel"] == False:
-                print("Você não pode coletar esse objeto.")
-                return
+    if not escolha.isdigit():
+        print("Digite um número válido.")
+        return
 
-            itens.append(id_objeto)
-            objeto["coletavel"] = False
-            print(f"Você coletou: {objeto['nome']}!")
+    id_objeto = int(escolha)
 
-        para = input("Parar de pegar objetos do local sim ou não, jovem? ")
-        while para not in sim and para not in nao: 
-            para = input("para de pegar objetos do local s/n? ")
+    if id_objeto not in pegaveis:
+        print("Esse objeto não está aqui.")
+        return
 
-        if para in sim:
-            sair == False
-        else: 
-            sair == True
+    objeto = objetos.objetos[id_objeto]
 
-    with open (invarquivo, "a", newline="", encoding="utf-8") as arqinv:
+    itens.append(id_objeto)
+    objeto["coletavel"] = False
+    print(f"Você coletou: {objeto['nome']}!")
+
+    if id_objeto == 21:
+        print("Os óculos mudam tudo... Talvez valha a pena revisitar os lugares que você já investigou.")
+
+    salvar_inventario()
+    progresso.objeto_progresso(progresso.matriz_progresso, sala_atual)
+
+
+def remover_item(id_objeto):
+    # usada pela interação quando o item é gasto
+    itens.remove(id_objeto)
+    salvar_inventario()
+
+
+def salvar_inventario():
+    # escreve no CSV os ids que o jogador tem agora
+    with open(invarquivo, "w", newline="", encoding="utf-8") as arqinv:
         escritor = csv.writer(arqinv)
-        escritor.writerow([id_objeto])
+        for id_objeto in itens:
+            escritor.writerow([id_objeto])
 
 
 def limpar_inventario():
     itens.clear()
-
-
-def ler_invcsv():
-
-    with open (invarquivo, "r", newline="", encoding="utf-8") as arqinv:
-        escritor = csv.reader(arqinv)
-        for l in arqinv:
-            itenscsv.append(l[0])
-            print(itenscsv)
-
-ler_invcsv()
-
+    salvar_inventario()

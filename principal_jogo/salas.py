@@ -1,7 +1,4 @@
 #Gerencia os quatro cenários e suas transições
-import objetos
-import inventario
-
 
 salas = ["sala de estar", "estudio", "sala de jantar", "quarto"]
 sala_inicial = 0
@@ -23,13 +20,14 @@ def comodos(sala_atual):
         if acao == "0":
             sala_atual = 0
 
+        elif acao == "1":
+            sala_atual = 1
+
         elif acao == "2":
             sala_atual = 2
-            print("")
 
         elif acao == "3":
             sala_atual = 3
-            print("")
 
     else:
 
@@ -45,7 +43,3 @@ def comodos(sala_atual):
             print("Você voltou para a sala de estar.")
 
     return sala_atual
-
-    
-
-

@@ -1,15 +1,14 @@
 #iniciara o game
 import salas
-import investigação
+import investigacao
 import objetos
 import inventario
 import interacao
 import jogo
 import progresso
-from pathlib import Path
-import csv
 import time
 import quadro
+import textos
 
 sim = ["sim", "s"]
 nao = ["nao", "não", "n"]
@@ -31,7 +30,6 @@ else:
 finais = progresso.carregar_finais()
 for final in finais:
     final[3] = int(final[3])
-matriz_progresso = progresso.criar_progresso()
 
 
 #==========================================================#
@@ -42,16 +40,17 @@ print("=-" * 30)
 
 if inicio == True:
 
-    caminho_texto = Path(__file__).parent / "requirements.txt"
-    with open(caminho_texto, "r", encoding="utf-8") as arq:
-        conteudo = arq.read()
-
-    partes = conteudo.split("§§§")
-
-    print(partes[1])
+    print(textos.INTRO)
 
 
 while inicio == True:
+    # cada partida começa do zero (objetos, inventário e progresso)
+    objetos.objetos = objetos.objets()
+    inventario.limpar_inventario()
+    progresso.matriz_progresso = progresso.criar_progresso()
+    progresso.documentos_lidos.clear()
+    progresso.salvar_progresso(progresso.matriz_progresso)
+
     entrou_na_casa = False
 
     time.sleep(1.5)
@@ -80,7 +79,7 @@ while inicio == True:
         time.sleep(0.8)
 
         print("no outro dia:")
-        print(partes[2])
+        print(textos.DIA_2)
 
         resposta = input("você quer entrar na casa, não quer? sim (s) ou não (n)? ").lower().strip()
         if resposta in sim:
@@ -105,7 +104,7 @@ while inicio == True:
             print("no outro dia:")
             time.sleep(0.3)
 
-            print(partes[3])
+            print(textos.DIA_3)
 
             time.sleep(0.3)
 
@@ -130,7 +129,7 @@ while inicio == True:
                 print("=-" * 30)
                 time.sleep(2)
 
-                print(partes[4])
+                print(textos.FINAL_BALA)
 
                 time.sleep(1)
                 print()
@@ -154,28 +153,34 @@ while inicio == True:
         time.sleep(0.8)
         print("=-" * 30)
         print()
-        print(partes[5])
+        print(textos.NOSTALGIA)
 
         # Define o cômodo inicial.
         sala_atual = salas.sala_inicial
 
         while entrou_na_casa == True:
             nome_sala = salas.salas[sala_atual]
+
+            # primeira vez no cômodo: mostra a descrição e marca como visitado
+            if progresso.matriz_progresso[1][sala_atual + 1] == 0:
+                print()
+                print(textos.SALAS[nome_sala])
+                progresso.progresso_visita(progresso.matriz_progresso, sala_atual)
+
             print("\nVocê está em:", nome_sala)
             resposta = jogo.menu()
 
 
-            # INVESTIGAR SALA
+            # INVESTIGAR SALA (abre os lugares do cômodo: sofá, relógio, cama...)
 
             if resposta == "1":
-                investigação.investigar(nome_sala)
-                salas.investigar_sala(sala_atual)
+                investigacao.investigar(sala_atual)
 
 
             # UTILIZAR ITEM
 
             elif resposta == "2":
-                interacao.interagir(nome_sala)
+                interacao.interagir(sala_atual, "")
 
 
             # MUDAR DE CÔMODO
@@ -186,11 +191,8 @@ while inicio == True:
 
             # VER INVENTÁRIO
 
-            
             elif resposta == "4":
-                q = None
                 inventario.mostrar_inventario()
-                print("=" * 33)
 
 
             # VER PROGRESSO
@@ -204,30 +206,30 @@ while inicio == True:
             elif resposta == "6":
                 entrou_na_casa = False
 
-            # OBSERVAR O QUADRO
 
+            # INTERAGIR COM O QUADRO (finais de morte)
 
-            # VERIFICAR FINAL BOM
             elif resposta == "7":
                 indice_final = quadro.interagir_quadro(nome_sala)
                 if indice_final is not None:
+                    print()
+                    print(f"Você descobriu o final {indice_final + 1}!")
                     finais[indice_final][3] += 1
                     progresso.salvar_finais(finais)
                     entrou_na_casa = False
+
+
+            # VERIFICAR FINAL BOM (os 3 quadros destruídos)
+
             if(
-                objetos.objetos[1]["dilacerado"] == True
+                entrou_na_casa == True
+                and objetos.objetos[1]["dilacerado"] == True
                 and objetos.objetos[2]["queimado"] == True
                 and objetos.objetos[3]["exorcizado"] == True
             ):
                 time.sleep(1)
-                print("Voce destruiu tudo... ao voltar para a casa, olhar para a janela parece um pesadelo, algo ainda esta la no seu quintal, deitado no sofa, a unica coisa que voce sente é... calma? voce apenas encara tranquilamente o ser, porem ele não lhe encara de volta")
-
-                time.sleep(4)
-                print("Voce conseguiu acabar com a amaldição do resto de sua descendencia, porem não acabou com a sua propria praga.")
-
+                print(textos.FINAL_BOM)
                 time.sleep(2)
-                print(partes[20])
-                time.sleep(4)
 
                 print("PARABÉNS, VOCÊ GANHOU O JOGO COM O FINAL BOM!")
                 finais[1][3] += 1
@@ -244,15 +246,3 @@ while inicio == True:
         progresso.ver_finais(finais)
 
     inicio = jogo.recomecar()
-    
-
-
-
-
-            
-
-
-
-
-
-

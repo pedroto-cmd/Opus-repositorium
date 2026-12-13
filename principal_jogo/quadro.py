@@ -1,6 +1,7 @@
 import time
 import objetos
 
+# "indice" = posição do final em progresso.FINAIS_PADRAO
 quadros = { #definir os quadros
     1:{"destruido": "dilacerado", "indice":2, "texto": "O jovem começa a te encarar cada vez mais, seu sorriso começa a se abrir mais e mais, ate ele te consumir por completo."},
     2:{"destruido": "queimado", "indice":3, "texto": "O velho te causa uma pena, uma estranha culpa te dilacera de dentro para fora, o quadro começa a te puxar, derrepente, afogado em meio a tinta, voce sente que esse foi o seu destino desde seu nascimento."},
@@ -16,7 +17,7 @@ def interagir_quadro(nome_sala):
     if id_quadro is None:
         print("Não existem quadros neste comodo.")
         return None
-    
+
     quadro = quadros[id_quadro]
     dados = objetos.objetos[id_quadro]
 
@@ -25,7 +26,7 @@ def interagir_quadro(nome_sala):
         print("Apenas os restos putrido da tinta pode ser visto")
         return None
     print("Ao se aproximar do quadro, uma estranha sensação de desejo lhe cerca, voce QUER, olhar pro quadro... mas talvez isso não seja uma boa escolha...")
-    resposta = input("Deseja mesmo o observar? s/n ")
+    resposta = input("Deseja mesmo o observar? s/n ").lower().strip()
     if resposta not in ["s", "sim"]:
         print("Voce se controla, um sentimento que essa escolha salvou sua vida lhe preenche")
         return None
