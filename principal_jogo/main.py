@@ -8,7 +8,8 @@ import jogo
 import progresso
 import time
 import quadro
-import textos
+import texto
+import interface
 
 sim = ["sim", "s"]
 nao = ["nao", "não", "n"]
@@ -40,7 +41,7 @@ print("=-" * 30)
 
 if inicio == True:
 
-    print(textos.INTRO)
+    print(texto.INTRO)
 
 
 while inicio == True:
@@ -79,7 +80,7 @@ while inicio == True:
         time.sleep(0.8)
 
         print("no outro dia:")
-        print(textos.DIA_2)
+        print(texto.DIA_2)
 
         resposta = input("você quer entrar na casa, não quer? sim (s) ou não (n)? ").lower().strip()
         if resposta in sim:
@@ -104,7 +105,7 @@ while inicio == True:
             print("no outro dia:")
             time.sleep(0.3)
 
-            print(textos.DIA_3)
+            print(texto.DIA_3)
 
             time.sleep(0.3)
 
@@ -129,7 +130,7 @@ while inicio == True:
                 print("=-" * 30)
                 time.sleep(2)
 
-                print(textos.FINAL_BALA)
+                print(texto.FINAL_BALA)
 
                 time.sleep(1)
                 print()
@@ -153,7 +154,7 @@ while inicio == True:
         time.sleep(0.8)
         print("=-" * 30)
         print()
-        print(textos.NOSTALGIA)
+        print(texto.NOSTALGIA)
 
         # Define o cômodo inicial.
         sala_atual = salas.sala_inicial
@@ -164,7 +165,7 @@ while inicio == True:
             # primeira vez no cômodo: mostra a descrição e marca como visitado
             if progresso.matriz_progresso[1][sala_atual + 1] == 0:
                 print()
-                print(textos.SALAS[nome_sala])
+                print(texto.SALAS[nome_sala])
                 progresso.progresso_visita(progresso.matriz_progresso, sala_atual)
 
             print("\nVocê está em:", nome_sala)
@@ -228,7 +229,7 @@ while inicio == True:
                 and objetos.objetos[3]["exorcizado"] == True
             ):
                 time.sleep(1)
-                print(textos.FINAL_BOM)
+                print(texto.FINAL_BOM)
                 time.sleep(2)
 
                 print("PARABÉNS, VOCÊ GANHOU O JOGO COM O FINAL BOM!")
