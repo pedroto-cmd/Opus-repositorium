@@ -221,8 +221,16 @@ def objets():
             "destruido": False,
             "oculto": True,
             "so_com_oculos": True     # só aparece com os óculos
-        }
+        },
 
+        23: {
+            "nome": "ponteiro do relógio, é claro",
+            "descricao": "serve bem como ponteiro de relógio",
+            "sala": "",
+            "local": "violino_trionto",
+            "coletavel": True,
+            "oculto": False,
+        }
     }
 
     return objetos
