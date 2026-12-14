@@ -113,7 +113,6 @@ class InterfaceOpus:
         outputs.put(("escrever_txt", "=-" * 30))
         outputs.put(("escrever_txt", texto.INTRO))
 
-
         while inicio == True:
         # cada partida começa do zero (objetos, inventário e progresso)
             objetos.objetos = objetos.objets()
@@ -227,7 +226,7 @@ class InterfaceOpus:
                 outputs.put(("escrever_txt", texto.NOSTALGIA))
 
                 # Define o cômodo inicial.
-                sala_atual = salas.sala_inicial
+                sala_atual = salas.comodos(sala_atual)
 
                 while entrou_na_casa == True:
                     nome_sala = salas.salas[sala_atual]
@@ -326,7 +325,7 @@ class InterfaceOpus:
         self.label_imagem = tkinter.Label(
             self.janela,
             bg="#000000",
-            text="imagem",
+            text="",
             fg="#888888",
             height= 28,
             )
@@ -381,5 +380,5 @@ class InterfaceOpus:
 if __name__ == "__main__":
 
     janela_init = InterfaceOpus()
-    janela_init.mostar_img("dados/imgs/sala_de_estar.png")
     janela_init.janela.mainloop()
+    janela_init.mostar_img("dados/imgs/none.png")
