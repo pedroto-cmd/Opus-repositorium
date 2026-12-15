@@ -9,7 +9,7 @@ def comodos(sala_atual):
 
 
     if sala_atual == 0:
-        interface.janela_init.mostar_img("dados/imgs/sala_de_estar.png")
+        interface.janela_init.pedir_img("dados/imgs/sala_de_estar.png")
         print("\nVocê está na sala de estar.")
         print("1 - Ir para o estúdio")
         print("2 - Ir para a sala de jantar")
@@ -25,15 +25,15 @@ def comodos(sala_atual):
 
         elif acao == "1":
             sala_atual = 1
-            interface.janela_init.mostar_img("dados/imgs/estudio.png")
+            interface.janela_init.pedir_img("dados/imgs/estudio.png")
 
         elif acao == "2":
             sala_atual = 2
-            interface.janela_init.mostar_img("dados/imgs/sala_de_jantar.png")
+            interface.janela_init.pedir_img("dados/imgs/sala_de_jantar.png")
 
         elif acao == "3":
             sala_atual = 3
-            interface.janela_init.mostar_img("dados/imgs/quarto.png")
+            interface.janela_init.pedir_img("dados/imgs/quarto.png")
 
     else:
 
@@ -46,6 +46,7 @@ def comodos(sala_atual):
             acao = input("Digite uma opção válida: ").strip()
         if acao == "1":
             sala_atual = 0
+            interface.janela_init.pedir_img("dados/imgs/sala_de_estar.png")
             print("Você voltou para a sala de estar.")
 
     return sala_atual

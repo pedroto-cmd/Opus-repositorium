@@ -1,7 +1,6 @@
 import objetos
 import inventario
 import salas
-import interface
 
 sim = ["sim", "s"]
 nao = ["nao", "não", "n"]
@@ -29,7 +28,7 @@ def interagir(sala_atual, local):
 
     while sair == False:
         if len(inventario.itens) == 0:
-            interface.outputs.put(("escrever_txt", "Você não possui itens para utilizar."))
+            print("Você não possui itens para utilizar.")
             return
 
         # OBJETOS DO CÔMODO que aceitam itens e ainda não foram resolvidos
@@ -45,14 +44,14 @@ def interagir(sala_atual, local):
                         alvos.append(id_objeto)
 
         if len(alvos) == 0:
-            interface.outputs.put(("escrever_txt", "Não há nenhum objeto para utilizar itens aqui."))
+            print("Não há nenhum objeto para utilizar itens aqui.")
             return
 
-        interface.outputs.put(("escrever_txt", "\n========== INVENTÁRIO =========="))
+        print("\n========== INVENTÁRIO ==========")
 
         for id_objeto in inventario.itens:
-            interface.outputs.put(("escrever_txt", f"{id_objeto} - {objetoo[id_objeto]['nome']}"))
-        interface.outputs.put(("escrever_txt", "0 - Cancelar"))
+            print(f"{id_objeto} - {objetoo[id_objeto]['nome']}")
+        print("0 - Cancelar")
 
         escolha = input("Qual item deseja utilizar? ").strip()
 
@@ -60,37 +59,37 @@ def interagir(sala_atual, local):
             return
 
         if not escolha.isdigit():
-            interface.outputs.put(("escrever_txt", "Digite um número válido."))
+            print("Digite um número válido.")
             continue
 
         id_item = int(escolha)
 
         if id_item not in inventario.itens:
-            interface.outputs.put(("escrever_txt", "Você não possui esse item."))
+            print("Você não possui esse item.")
             continue
 
 
         # ESCOLHER OBJETO DO CÔMODO
 
-        interface.outputs.put(("escrever_txt", "\n========== OBJETOS DO LOCAL =========="))
+        print("\n========== OBJETOS DO LOCAL ==========")
 
         for id_objeto in alvos:
-            interface.outputs.put(("escrever_txt", f"{id_objeto} - {objetoo[id_objeto]['nome']}"))
-        interface.outputs.put(("escrever_txt", "0 - Cancelar"))
+            print(f"{id_objeto} - {objetoo[id_objeto]['nome']}")
+        print("0 - Cancelar")
 
-        escolha = interface.InterfaceOpus.chamar_input_output(inputs, outputs, "Em qual objeto deseja utilizar o item? ").strip()
+        escolha = input("Em qual objeto deseja utilizar o item? ").strip()
 
         if escolha == "0":
             return
 
         if not escolha.isdigit():
-            interface.outputs.put(("escrever_txt", "Digite um número válido."))
+            print("Digite um número válido.")
             continue
 
         id_alvo = int(escolha)
 
         if id_alvo not in alvos:
-            interface.outputs.put(("escrever_txt", "Esse objeto não está aqui."))
+            print("Esse objeto não está aqui.")
             continue
 
 
@@ -149,11 +148,11 @@ def interagir(sala_atual, local):
         # (se a combinação não existe, resultado continua "" e nada acontece: o item NÃO é gasto)
 
         if resultado == "":
-            interface.outputs.put(("escrever_txt", "\nNada acontece..."))
+            print("\nNada acontece...")
 
         else:
-            interface.outputs.put(("escrever_txt", "\n" + resultado))
-            interface.outputs.put(("escrever_txt", f"Você perdeu o item: {objetoo[id_item]['nome']}!"))
+            print("\n" + resultado)
+            print(f"Você perdeu o item: {objetoo[id_item]['nome']}!")
             inventario.remover_item(id_item)
 
         if len(inventario.itens) == 0:

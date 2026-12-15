@@ -14,6 +14,11 @@ import jogo
 import quadro
 import salas
 import time
+import builtins
+from tkinter import font as tkfont
+
+# a janela fica guardada aqui para os outros arquivos (salas.py) poderem pedir imagens
+janela_init = None
 
 
 class InterfaceOpus:
@@ -40,9 +45,14 @@ class InterfaceOpus:
             
 
 
-    def escrever_txt(self, texto):
-        self.caixa_texto.configure(state="normal")   
-        self.caixa_texto.insert(tkinter.END, texto + "\n")
+    def pedir_img(self, caminho):
+        # usado pelo jogo (que roda em outra thread): pede para a janela trocar a imagem
+        self.thread_outputs.put(("mostar_img", caminho))
+
+
+    def escrever_txt(self, texto, cor=None):
+        self.caixa_texto.configure(state="normal")
+        self.caixa_texto.insert(tkinter.END, texto + "\n", cor)
         self.caixa_texto.see(tkinter.END)
         self.caixa_texto.configure(state="disabled")
 
@@ -55,13 +65,12 @@ class InterfaceOpus:
 
     def enviar_txt(self, evento=None):
         comando = self.escrever.get().strip()
-        if not comando:
-            return
+        # ENTER vazio também vale (o jogo pede "aperte ENTER para voltar")
 
         comando = int(comando) if comando.isdigit() else comando
 
         self.escrever.delete(0, tkinter.END)
-        self.escrever_txt(f"> {comando}")
+        self.escrever_txt(f"> {comando}", "jogador")
         self.thread_inputs.put(comando)
 
     
@@ -89,6 +98,19 @@ class InterfaceOpus:
 
     @staticmethod
     def start_jogo(inputs, outputs):
+
+        # os outros arquivos (salas, investigacao, jogo...) continuam usando print() e input().
+        # Aqui eles passam a escrever e ler na janela em vez do terminal.
+        def print_janela(*partes, sep=" ", end="\n", **resto):
+            outputs.put(("escrever_txt", sep.join(str(p) for p in partes)))
+
+        def input_janela(prompt=""):
+            return InterfaceOpus.chamar_input_output(inputs, outputs, prompt)
+
+        builtins.print = print_janela
+        builtins.input = input_janela
+
+        outputs.put(("mostar_img", "dados/imgs/arte.png"))
 
         sim = ["sim", "s"]
         nao = ["nao", "não", "n"]
@@ -202,7 +224,7 @@ class InterfaceOpus:
                         outputs.put(("escrever_txt", texto.FINAL_BALA))
 
                         time.sleep(1)
-                        outputs.put((" "))
+                        outputs.put(("escrever_txt", " "))
                         outputs.put(("escrever_txt", "=-" * 30))
                         outputs.put(("escrever_txt", "Você descobriu o final 1! Parabéns!"))
 
@@ -226,6 +248,7 @@ class InterfaceOpus:
                 outputs.put(("escrever_txt", texto.NOSTALGIA))
 
                 # Define o cômodo inicial.
+                sala_atual = 0
                 sala_atual = salas.comodos(sala_atual)
 
                 while entrou_na_casa == True:
@@ -321,7 +344,16 @@ class InterfaceOpus:
         self.janela = tkinter.Tk()
         self.janela.title("Opus")
         self.janela.geometry("800x720")
+        self.janela.minsize(640, 560)
         self.janela.configure(bg="#010101")
+        # usa a primeira fonte mono que existir no computador
+        fontes = tkfont.families()
+        self.fonte = "Courier"
+        for nome in ("Cascadia Mono", "Consolas", "Menlo", "DejaVu Sans Mono"):
+            if nome in fontes:
+                self.fonte = nome
+                break
+
         self.label_imagem = tkinter.Label(
             self.janela,
             bg="#000000",
@@ -336,9 +368,15 @@ class InterfaceOpus:
            state = "disabled",
            bg = "#1E1E1E", 
            fg = "#E7E7E7",
-           font = ("Cascadia Mono", 13),
+           font = (self.fonte, 13),
            height=8,
+           bd=0,
+           highlightthickness=0,
+           padx=12,
+           pady=10,
+           spacing3=3,
         )
+        self.caixa_texto.tag_configure("jogador", foreground="#8fb8de")
         self.caixa_texto.pack(fill = "both", expand = True, padx = 10, pady = (0, 10))
         self.frame_escrever = tkinter.Frame(self.janela, bg="#353535")
         self.frame_escrever.pack(fill="x", padx = 10, pady = 10)
@@ -347,7 +385,7 @@ class InterfaceOpus:
             bg="#161616",
             fg="#eeecec",
             insertbackground="#ffffff",
-            font = ("Cascadia Mono", 13),
+            font = (self.fonte, 13),
         )
         self.escrever.pack(side="left", fill="x", expand= True, ipady= 6)     
 
@@ -356,8 +394,12 @@ class InterfaceOpus:
             text="ENTER",
             bg="#1D1D1D",
             fg="#ffffff",
-            font=("Cascadia Mono", 13, "bold"),
+            font=(self.fonte, 13, "bold"),
             padx=15,
+            activebackground="#333333",
+            activeforeground="#ffffff",
+            bd=0,
+            cursor="hand2",
         )
         self.botao.pack(side="right", padx=(10, 0))
 
@@ -366,9 +408,13 @@ class InterfaceOpus:
         self.escrever.focus()
 
 
+        global janela_init
+        janela_init = self
+
         self.thread_inputs = queue.Queue()
         self.thread_outputs = queue.Queue()
 
+        self.mostar_img("dados/imgs/none.png")
         self.processador_outputs()
         threading.Thread(
             target=self.start_jogo,
@@ -379,6 +425,4 @@ class InterfaceOpus:
 
 if __name__ == "__main__":
 
-    janela_init = InterfaceOpus()
-    janela_init.janela.mainloop()
-    janela_init.mostar_img("dados/imgs/none.png")
+    InterfaceOpus().janela.mainloop()
