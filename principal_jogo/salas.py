@@ -7,22 +7,28 @@ sala_atual = 0
 
 def comodos(sala_atual):
 
-
-    if sala_atual == 0:
-        interface.janela_init.pedir_img("dados/imgs/sala_de_estar.png")
-        print("\nVocê está na sala de estar.")
+        print(f"\nVocê está na {salas[sala_atual]}.")
+        print("0 - Permanecer") 
         print("1 - Ir para o estúdio")
         print("2 - Ir para a sala de jantar")
         print("3 - Ir para o quarto")
-        print("0 - Permanecer")
+        print("4 - Ir para a sala de estar")
+        
         acao = input("Escolha para onde deseja ir: ").strip()
 
-        while acao not in ["0", "1", "2", "3"]:
-            acao = input("Digite uma opção válida: ").strip()
+        while acao not in ["0", "1", "2", "3", "4"]: #caso não escreva um dos numeros, leva para digitar denovo
+            acao = input("Digite a opção certa, dedo torto: ").strip()
+        while acao != "0":
+            if int(acao) - 1 == sala_atual:
+                acao = input("Você já está nessa sala. Digite certo dedo torto: ").strip()
+
+                while acao not in ["0", "1", "2", "3", "4"]:
+                    acao = input("Digite uma opção válida: ").strip()
+            else:
+                break
 
         if acao == "0":
-            sala_atual = 0
-
+            pass
         elif acao == "1":
             sala_atual = 1
             interface.janela_init.pedir_img("dados/imgs/estudio.png")
@@ -35,18 +41,8 @@ def comodos(sala_atual):
             sala_atual = 3
             interface.janela_init.pedir_img("dados/imgs/quarto.png")
 
-    else:
-
-        print(f"\nVocê está no {salas[sala_atual]}.")
-        print("1 - Voltar para a sala de estar")
-        print("0 - Permanecer")
-
-        acao = input("O que deseja fazer? ").strip()
-        while acao not in ["0", "1"]:
-            acao = input("Digite uma opção válida: ").strip()
-        if acao == "1":
+        elif acao == "4":
             sala_atual = 0
             interface.janela_init.pedir_img("dados/imgs/sala_de_estar.png")
-            print("Você voltou para a sala de estar.")
 
-    return sala_atual
+        return sala_atual
