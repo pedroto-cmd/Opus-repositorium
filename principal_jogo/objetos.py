@@ -1,15 +1,6 @@
 #programação dos objetos pistas etc
-#
-# "sala"  -> cômodo onde o objeto está (igual ao nome em salas.salas)
-# "local" -> lugar dentro do cômodo (sofa, relogio, cama...) — é o mesmo "local" usado na investigação
-# "oculto" -> True = o jogador ainda não vê o objeto
-# "so_com_oculos" -> aparece quando o jogador tem os óculos (id 21)
-# "documento" -> dá para ler
-#
-# objets() CRIA um dicionário novo com todos os objetos.
-# O jogo usa UM dicionário só, guardado em "objetos" (logo abaixo), senão
-# tudo que o jogador mudasse seria perdido. Todo mundo usa objetos.objetos.
 
+# "sala"  -> cômodo onde o objeto está (igual ao nome em salas.salas)
 def objets():
     objetos = {
 
@@ -47,9 +38,9 @@ def objets():
             "nome": "crucifixo",
             "descricao": "Uma cruz sagrada. Parece ser a única coisa pura nesta casa.",
             "sala": "estudio",
-            "local": "violino_trionto",
+            "local": "mesa_estudio",
             "coletavel": True,
-            "oculto": True            # aparece quando o cubo maldito é destruído
+            "oculto": True       
         },
 
         5: {
@@ -58,7 +49,7 @@ def objets():
             "sala": "sala de estar",
             "local": "relogio",
             "coletavel": True,
-            "oculto": True            # aparece quando acerta a hora do relógio
+            "oculto": True         
         },
 
         6: {
@@ -67,7 +58,7 @@ def objets():
             "sala": "estudio",
             "local": "gaveta",
             "coletavel": True,
-            "oculto": True            # aparece quando a gaveta é aberta
+            "oculto": True  
         },
 
         7: {
@@ -84,7 +75,7 @@ def objets():
             "nome": "tesoura funcional",
             "descricao": "excelente para rasgar coisas.",
             "sala": "sala de jantar",
-            "local": "baixo_mesa",
+            "local": "mesa_janta",
             "coletavel": True,
             "oculto": False
         },
@@ -123,7 +114,7 @@ def objets():
             "sala": "sala de estar",
             "local": "sofa",
             "coletavel": True,
-            "oculto": True            # aparece quando corta o sofá com a tesoura
+            "oculto": True 
         },
 
        13: {
@@ -132,6 +123,7 @@ def objets():
             "local": "gaveta",
             "coletavel": False,
             "aberta": False,
+            "chave quebrada": False,
             "oculto": False
         },
 
@@ -175,7 +167,7 @@ def objets():
 
         18: {
             "nome": "carta ao dormir",
-            "descricao": "'Tinta, tinta, tinta, demonio da tinta, pega essa criança, que tem medo que a sinta' Voce não consegue ler o resto, parece ter sido rasgada dessesperadamente...",          # TODO: escrever o texto da carta
+            "descricao": "'Tinta, tinta, tinta, demonio da tinta, pega essa criança, que tem medo que a sinta' \nVoce não consegue ler o resto, parece ter sido rasgada dessesperadamente...",          
             "sala": "quarto",
             "local": "baixo_cama",
             "coletavel": False,
@@ -190,12 +182,12 @@ def objets():
             "local": "baixo_mesa",
             "coletavel": True,
             "oculto": True,
-            "so_com_oculos": True     # só aparece com os óculos
+            "so_com_oculos": True     
         },
 
         20: {
             "nome": "carta do atêlie",
-            "descricao": "Meus quadro finalmente tão vendendo! desde que eu fiz aquilo! eu me sinto sujo... mas ao mesmo tempo glorificado! ontem porem, uma carta, não! um cantigo sobre um tao de demonio da tinta apareceu embaixo da minha cama... fiquei com medo e rasguei o mais rapido possivel!",          # TODO: escrever o texto da carta
+            "descricao": "Meus quadro finalmente tão vendendo! desde que eu fiz aquilo! eu me sinto sujo... mas ao mesmo tempo glorificado! ontem porem, uma carta, não! um cantigo sobre um tao de demonio da tinta apareceu embaixo da minha cama... fiquei com medo e rasguei o mais rapido possivel!",          
             "sala": "estudio",
             "local": "mesa_estudio",
             "coletavel": False,
@@ -209,35 +201,36 @@ def objets():
             "sala": "estudio",
             "local": "gaveta",
             "coletavel": True,
-            "oculto": True            # aparece quando a gaveta é aberta
+            "oculto": True            
         },
 
         22: {
             "nome": "Cubo Maldito",
             "descricao": "Um cubo com olhos humanos que se mexem.",
             "sala": "estudio",
-            "local": "violino_trionto",
+            "local": "mesa_estudio",
             "coletavel": False,
             "destruido": False,
             "oculto": True,
-            "so_com_oculos": True     # só aparece com os óculos
+            "so_com_oculos": True  
         },
 
         23: {
             "nome": "ponteiro do relógio, é claro",
             "descricao": "serve bem como ponteiro de relógio",
             "sala": "estudio",
-            "local": "violino_trionto",
+            "local": "mesa_estudio",
             "coletavel": True,
             "oculto": False,
         },
 
         24: {
             "nome": "glitch",
-            "descricao": "APENAS TESTE O QUE É LOUCURA!  \n (e vá ao menu)",
+            "descricao": "APENAS TESTE O QUE É LOUCURA!",
             "oculto": True,
             "coletavel": True,
-            "local": "parede"     
+            "local": "parede",     #11
+            "sala": None 
         },
 
         25: {
@@ -246,8 +239,7 @@ def objets():
             "oculto": True,
             "coletavel": True,
             "local": "sofa",
-            "sala": "sala de estar",
-            "so_com_oculos": True
+            "sala": "sala de estar"
         },
 
         26:{
@@ -261,7 +253,7 @@ def objets():
         },
 
         27: {
-            "nome": "objeto absoluto",
+            "nome": "objeto sagrado",
             "descricao": "",
             "local": None,
             "sala": None,
@@ -274,29 +266,9 @@ def objets():
             "local": "parede_estudio",
             "oculto": False,
             "coletavel": False
-        },
-
-        29: {
-            "nome": "Carta do ventre",
-            "descricao": "\n Meu filho, esse é o boneco que voce tanto amava. Faz um tempo que voce mudou, se afastou de nõs. Estou lhe mandando esse boneco para ti, eu sei como voce se trancava no quarto para brincar com ele. \n Com saudades, mamãe",
-            "sala": "sala de estar",
-            "oculto": False,
-            "local": "relogio",
-            "coletavel": True
-
-        },
-
-        30: {
-            "nome": "item quase absoluto",
-            "local": None,
-            "sala": None,
-            "componentes": []
         }
 
     }
-
     return objetos
 
-
-# o dicionário que o jogo usa (criado uma vez). Para recomeçar o jogo: objetos.objetos = objetos.objets()
 objetos = objets()

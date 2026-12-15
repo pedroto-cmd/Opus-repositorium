@@ -54,7 +54,7 @@ def pegar_objeto(sala_atual, local):
     for id_objeto in objetos.objetos:
         objeto = objetos.objetos[id_objeto]
 
-        if objeto["sala"] == nome_sala and objeto["local"] == local:
+        if objeto.get("sala") == nome_sala and objeto.get("local") == local:
             if objeto["coletavel"] == True and objeto_visivel(id_objeto) == True:
                 pegaveis.append(id_objeto)
 

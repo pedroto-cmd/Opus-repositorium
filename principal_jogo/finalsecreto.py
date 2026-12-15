@@ -74,9 +74,11 @@ def finalsecreto():
     print("-você: vou te exorcizar, demônio maldito!")
 
     print("=-" * 50)
-    print("->->->->-> JOGO 1 <-<-<-<-<-")
+    print("->->->->-> JOGO 1 - DADOS <-<-<-<-<-")
 
     
+
+
 
 
 
