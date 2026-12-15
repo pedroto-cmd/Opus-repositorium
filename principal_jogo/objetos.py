@@ -235,10 +235,11 @@ def objets():
         24: {
             "nome": "glitch",
             "descricao": "APENAS TESTE O QUE É LOUCURA!",
+            "sala": "sala de estar",
             "oculto": True,
             "coletavel": True,
             "local": "parede"     #11
-        },
+            },
 
         25: {
             "nome": "corda",
