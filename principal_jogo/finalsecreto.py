@@ -1,0 +1,4 @@
+import interacao
+import objetos
+import inventario
+import investigacao

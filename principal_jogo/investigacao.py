@@ -30,6 +30,8 @@ def investigar(sala_atual):
     # Todos os objetos vêm de objetos.objetos (um dicionário só, compartilhado pelo jogo todo).
     objetoo = objetos.objetos
 
+    local = ["sofa", "relogio", "parede", "mesa_janta", "baixo_mesa" "gaveta", "cama", "guarda-roupa", "em baixo da cama"]
+
     r = False
 
     if sala_atual == 0:
