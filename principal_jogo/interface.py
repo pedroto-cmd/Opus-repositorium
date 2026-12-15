@@ -17,13 +17,13 @@ import time
 import builtins
 from tkinter import font as tkfont
 
-# a janela fica guardada aqui para os outros arquivos (salas.py) poderem pedir imagens
+
 janela_init = None
 
 
 class InterfaceOpus:
 
-    def carregar_img(self, caminho, largura_max = 900, altura_max=550):
+    def carregar_img(self, caminho, largura_max = 960, altura_max=450):
         caminhocompleto = Path(__file__).resolve().parent.parent
         caminhodados = caminhocompleto / caminho
 
@@ -163,7 +163,6 @@ class InterfaceOpus:
 
                 time.sleep(0.3)
                 outputs.put(("escrever_txt", "Você entrou na casa."))
-                janela_init.pedir_img("dados/imgs/sala_de_estar.png")
 
                 entrou_na_casa = True
 
@@ -255,7 +254,10 @@ class InterfaceOpus:
 
                 # Define o cômodo inicial.
                 sala_atual = 0
-                sala_atual = salas.comodos(sala_atual)
+                outputs.put(("mostar_img", "dados/imgs/sala_de_estar.png"))
+
+                # True = ao chegar num cômodo novo, abre direto a investigação (sem o menu principal)
+                ir_direto_investigar = False
 
                 while entrou_na_casa == True:
                     nome_sala = salas.salas[sala_atual]
@@ -267,13 +269,31 @@ class InterfaceOpus:
                         progresso.progresso_visita(progresso.matriz_progresso, sala_atual)
 
                     outputs.put(("escrever_txt", f"\nVocê está em: {nome_sala}"))
+
+                    # acabou de mudar de cômodo: abre a investigação direto.
+                    # Ao escolher "voltar ao menu" lá dentro, o menu principal aparece normalmente.
+                    if ir_direto_investigar == True:
+                        ir_direto_investigar = False
+                        nova_sala = investigacao.investigar(sala_atual)
+
+                        # trocou de cômodo lá dentro: recomeça o laço para mostrar a nova sala
+                        if nova_sala != sala_atual:
+                            sala_atual = nova_sala
+                            ir_direto_investigar = True
+                            continue
+
                     resposta = jogo.menu()
 
 
                     # INVESTIGAR SALA (abre os lugares do cômodo: sofá, relógio, cama...)
 
                     if resposta == "1":
-                        investigacao.investigar(sala_atual)
+                        nova_sala = investigacao.investigar(sala_atual)
+
+                        # trocou de cômodo na investigação: abre a investigação da nova sala
+                        if nova_sala != sala_atual:
+                            sala_atual = nova_sala
+                            ir_direto_investigar = True
 
 
                     # UTILIZAR ITEM
@@ -285,7 +305,10 @@ class InterfaceOpus:
                     # MUDAR DE CÔMODO
 
                     elif resposta == "3":
+                        sala_antiga = sala_atual
                         sala_atual = salas.comodos(sala_atual)
+                        if sala_atual != sala_antiga:
+                            ir_direto_investigar = True
 
 
                     # VER INVENTÁRIO
@@ -350,7 +373,7 @@ class InterfaceOpus:
         self.janela = tkinter.Tk()
         self.janela.title("Opus")
         self.janela.geometry("800x720")
-        self.janela.minsize(640, 1000)
+        self.janela.minsize(900, 800)
         self.janela.configure(bg="#010101")
         # usa a primeira fonte mono que existir no computador
         fontes = tkfont.families()
@@ -374,7 +397,7 @@ class InterfaceOpus:
            state = "disabled",
            bg = "#1E1E1E", 
            fg = "#E7E7E7",
-           font = (self.fonte, 13),
+           font = (self.fonte, 12),
            height=8,
            bd=0,
            highlightthickness=0,
@@ -411,12 +434,9 @@ class InterfaceOpus:
 
         self.botao.configure(command=self.enviar_txt)
         self.escrever.bind("<Return>", self.enviar_txt)
-        
         self.escrever.focus()
 
-
         self.janela.bind_all("<F11>", self.tela_f11)
-
 
         global janela_init
         janela_init = self
