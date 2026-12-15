@@ -234,10 +234,10 @@ def objets():
 
         24: {
             "nome": "glitch",
-            "descricao": "APENAS TESTE O QUE É LOUCURA!",
+            "descricao": "APENAS TESTE O QUE É LOUCURA!  \n (e vá ao menu)",
             "oculto": True,
             "coletavel": True,
-            "local": "parede"     #11
+            "local": "parede"     
         },
 
         25: {
@@ -246,7 +246,8 @@ def objets():
             "oculto": True,
             "coletavel": True,
             "local": "sofa",
-            "sala": "sala de estar"
+            "sala": "sala de estar",
+            "so_com_oculos": True
         },
 
         26:{
@@ -260,7 +261,7 @@ def objets():
         },
 
         27: {
-            "nome": "objeto sagrado",
+            "nome": "objeto absoluto",
             "descricao": "",
             "local": None,
             "sala": None,
@@ -273,6 +274,23 @@ def objets():
             "local": "parede_estudio",
             "oculto": False,
             "coletavel": False
+        },
+
+        29: {
+            "nome": "Carta do ventre",
+            "descricao": "\n Meu filho, esse é o boneco que voce tanto amava. Faz um tempo que voce mudou, se afastou de nõs. Estou lhe mandando esse boneco para ti, eu sei como voce se trancava no quarto para brincar com ele. \n Com saudades, mamãe",
+            "sala": "sala de estar",
+            "oculto": False,
+            "local": "relogio",
+            "coletavel": True
+
+        },
+
+        30: {
+            "nome": "item quase absoluto",
+            "local": None,
+            "sala": None,
+            "componentes": []
         }
 
     }

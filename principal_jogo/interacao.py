@@ -12,7 +12,8 @@ alvos_possiveis = {
     3: "exorcizado",    # quadro do diabo
     7: "sofa aberto",   # sofá
     13: "aberta",       # gaveta
-    22: "destruido"     # cubo maldito
+    22: "destruido",     # cubo maldito
+    11: "explodida"
 }
 
 
@@ -141,7 +142,19 @@ def interagir(sala_atual, local):
             objetoo[22]["so_com_oculos"] = False
             objetoo[4]["oculto"] = False
 
-            resultado = "Você fura os olhos do cubo, um por um. Ele se desfaz em pó e libera o crucifixo!"
+            resultado = "Você fura os olhos do cubo, um por um. Ele se desfaz em pó e libera o CRUCIFIXO!"
+
+
+        #pegar o explosivo
+        elif id_item == 25 and id_alvo == 28:
+            objetoo[26]["oculto"] = False
+
+            resultado = "você tacou a corda na fresta da parede, ela derrubou um EXPLOSIVO. Use com cuidado."
+
+        #explodir a parede com glitch
+        elif id_item == 26 and id_alvo == 11:
+            objetoo[11]["explodida"] = True
+            objetoo[24]["oculto"] = False 
 
 
         # CONSUMIR ITEM

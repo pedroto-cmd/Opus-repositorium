@@ -5,6 +5,8 @@ import interacao
 import progresso
 import time
 
+sim = ["s", "sim", "si"]
+nao = ["n", "nao", "não"]
 
 def ler_documento(sala_atual, id_documento):
     # mostra o nome e o texto de um documento e conta em "Documentos lidos"
@@ -137,11 +139,24 @@ def investigar(sala_atual):
 
                             # o Novril diz: "o último suspiro de hoje" -> 23:59. Para mudar a resposta, mude aqui.
                             if hora == "2359" or hora == "1159":
-                                time.sleep(0.5)
-                                print("Voce coloca a hora exata, a hora do nascimento do pintor.")
-                                print("A porta do relogio se abre, mostrando um boneco de pano de um marinheiro, e uma carta;")
-                                print('"Meu filho, esse é o boneco que voce tanto amava. Faz um tempo que voce mudou, se afastou de sua mãe e pai, estou lhe mandando esse boneco para ti, eu sei como voce se trancava no quarto para brincar com ele, voce trancava a porta, e apos eu e seu pai entrar de novo, voce ja estava dormindo, com saudades, mamae"')
                                 objetoo[5]["oculto"] = False
+                                
+                                time.sleep(0.5)
+                                print("Voce coloca a hora exata, a hora do nascimento do seu pai.")
+                                print("A porta do relogio se abre, mostrando um boneco de pano de um marinheiro, e uma carta;")
+
+                                print('')
+                                r = input("ler carta? s/n").strip
+
+                                while r not in sim and r not in nao:
+                                    r = input("digitre sim (s) ou não (n) para ler a carta.")
+
+                                if r in sim:
+                                    print(objetoo[29]["nome"])
+                                    print(objetoo[29]["descricao"])
+
+                                
+
 
                             else:
                                 print("Os ponteiros giram, mas nada acontece... não deve ser essa a hora.")
