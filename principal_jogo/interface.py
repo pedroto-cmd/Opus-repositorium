@@ -23,7 +23,7 @@ janela_init = None
 
 class InterfaceOpus:
 
-    def carregar_img(self, caminho, largura_max = 960, altura_max=450):
+    def carregar_img(self, caminho, largura_max = 900, altura_max=550):
         caminhocompleto = Path(__file__).resolve().parent.parent
         caminhodados = caminhocompleto / caminho
 
@@ -94,6 +94,11 @@ class InterfaceOpus:
             outputs.put(("escrever_txt", prompt))
         entrada = inputs.get()
         return str(entrada).lower().strip()
+
+
+    def tela_f11(self, evento=None):
+        tela_atual = self.janela.attributes("-fullscreen")
+        self.janela.attributes("-fullscreen", not tela_atual)
 
 
     @staticmethod
@@ -344,12 +349,12 @@ class InterfaceOpus:
         self.janela = tkinter.Tk()
         self.janela.title("Opus")
         self.janela.geometry("800x720")
-        self.janela.minsize(640, 560)
+        self.janela.minsize(640, 1000)
         self.janela.configure(bg="#010101")
         # usa a primeira fonte mono que existir no computador
         fontes = tkfont.families()
-        self.fonte = "Courier"
-        for nome in ("Cascadia Mono", "Consolas", "Menlo", "DejaVu Sans Mono"):
+        self.fonte = "Consolas"
+        for nome in ("Consolas"):
             if nome in fontes:
                 self.fonte = nome
                 break
@@ -405,7 +410,11 @@ class InterfaceOpus:
 
         self.botao.configure(command=self.enviar_txt)
         self.escrever.bind("<Return>", self.enviar_txt)
+        
         self.escrever.focus()
+
+
+        self.janela.bind_all("<F11>", self.tela_f11)
 
 
         global janela_init
