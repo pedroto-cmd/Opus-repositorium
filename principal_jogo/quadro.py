@@ -1,5 +1,19 @@
 import time
 import objetos
+import interface
+from pathlib import Path
+import salas
+
+cacojovem = Path(__file__).resolve().parent.parent
+cadatajovem = cacojovem /"jovem.png"
+
+cacovelho = Path(__file__).resolve().parent.parent
+cadatavelho = cacovelho /"velho.png"
+
+cacodiabo = Path(__file__).resolve().parent.parent
+cadatadiabo = cacodiabo /"diabo.png"
+
+
 
 # "indice" = posição do final em progresso.FINAIS_PADRAO
 quadros = { #definir os quadros
@@ -13,6 +27,13 @@ def interagir_quadro(nome_sala):
     for id_objeto in quadros:
         if objetos.objetos[id_objeto]["sala"] == nome_sala:
             id_quadro = id_objeto
+
+        if id_quadro == 3:
+            interface.janela_init.pedir_img("dados/imgs/diabo.png")
+        if id_quadro == 2:
+            interface.janela_init.pedir_img("dados/imgs/velho.png")
+        if id_quadro == 1:
+            interface.janela_init.pedir_img("dados/imgs/jovem.png")
 
     if id_quadro is None:
         print("Não existem quadros neste comodo.")
@@ -29,7 +50,16 @@ def interagir_quadro(nome_sala):
     resposta = input("Deseja mesmo o observar? s/n ").lower().strip()
     if resposta not in ["s", "sim"]:
         print("Voce se controla, um sentimento que essa escolha salvou sua vida lhe preenche")
+
+        if id_quadro == 3:
+            interface.janela_init.pedir_img("dados/imgs/estudio.png")
+        if id_quadro == 2:
+            interface.janela_init.pedir_img("dados/imgs/sala_de_jantar.png")
+        if id_quadro == 1:
+            interface.janela_init.pedir_img("dados/imgs/quarto.png")
+
         return None
+
     time.sleep(1)
     print("=-"*30)
     print(quadro["texto"])
