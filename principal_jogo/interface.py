@@ -163,6 +163,7 @@ class InterfaceOpus:
 
                 time.sleep(0.3)
                 outputs.put(("escrever_txt", "Você entrou na casa."))
+                janela_init.pedir_img("dados/imgs/sala_de_estar.png")
 
                 entrou_na_casa = True
 
