@@ -32,9 +32,8 @@ def investigar(sala_atual):
     objetoo = objetos.objetos
 
     # Todos os locais do jogo, por cômodo (o nome tem que ser igual ao campo "local" do objetos.py).
-    # Obs.: o nome é "locais" porque abaixo a variável "local" guarda UM texto de cada vez.
     locais = [
-        "sofa", "relogio", "parede", "mesa_estudio", "parede_estudio", "gaveta", "quadrodiabo" "mesa_janta", "baixo_mesa", "quadrovelho", "cama", "baixo_cama", "quadrojovem",
+        "sofa", "relogio", "mesa_estudio", "gaveta", "quadrodiabo", "mesa_janta", "baixo_mesa", "quadrovelho", "cama", "baixo_cama", "quadrojovem",
     ]
 
     r = False
@@ -45,27 +44,26 @@ def investigar(sala_atual):
             # menu da sala
             print("1 - investigar sofá")
             print("2 - investigar relógio")
-            print("3 - investigar estante")
-            print("4 - ver inventário")
-            print("5 - mudar de cômodo")
-            print("6 - voltar ao menu")
+            print("3 - ver inventário")
+            print("4 - mudar de cômodo")
+            print("5 - voltar ao menu")
 
             print("-" * 30)
 
             i = input("o que deseja investigar? ").strip()
 
-            while i not in ["1", "2", "3", "4", "5", "6"]:
+            while i not in ["1", "2", "3", "4", "5"]:
                 i = input("digite certo, dedo torto. ").strip()
 
-            if i == "6":
-                return
-
             if i == "5":
+                return sala_atual
+
+            if i == "4":
                 nova_sala = salas.comodos(sala_atual)
                 if nova_sala != sala_atual:
                     return nova_sala
 
-            if i == "4":
+            if i == "3":
                 inventario.mostrar_inventario()
 
             if i == "1":
@@ -180,7 +178,7 @@ def investigar(sala_atual):
                                 print("A porta do relogio se abre, mostrando um boneco de pano de um marinheiro, e uma carta;")
 
                                 print('')
-                                r = input("ler carta? s/n").strip
+                                r = input("ler carta? s/n").strip().lower()
 
                                 while r not in sim and r not in nao:
                                     r = input("digitre sim (s) ou não (n) para ler a carta.")
@@ -195,43 +193,6 @@ def investigar(sala_atual):
                     elif ka == "4":
                         inventario.pegar_objeto(sala_atual, local)
 
-            elif i == "3":
-                r = True
-                local = "parede"
-
-                while r == True:
-                    print("Nossa, que parede estranha... mas o que você esperava? afinal, é so uma parede...")
-                    time.sleep(0.5)
-                    print("Ao mesmo tempo, parece que há algo vivo dentro da parede... chega a me dar calafrios.")
-                    time.sleep(0.5)
-
-                    #menu da parede
-
-                    print("1 - voltar")
-                    print("2 - usar item")
-                    print("3 - pegar item")
-                    print("4 - mudar de cômodo")
-                    print("-" * 30)
-
-                    ka = input("o que deseja fazer? ").strip()
-
-                    while ka not in ["1", "2", "3", "4"]:
-                        ka = input("digite certo, dedo torto. ").strip()
-
-                    if ka == "1":
-                        r = False
-
-                    elif ka == "4":
-                        nova_sala = salas.comodos(sala_atual)
-                        if nova_sala != sala_atual:
-                            return nova_sala
-
-                    elif ka == "2":
-                        interacao.interagir(sala_atual, local)
-
-                    elif ka == "3":
-                        inventario.pegar_objeto(sala_atual, local)
-
 
 #===========================divisao===========================#
 
@@ -241,29 +202,28 @@ def investigar(sala_atual):
         while True:
             # menu da sala
             print("1 - investigar a mesa do estúdio (atêlie)")
-            print("2 - investigar a parede do estudio")
-            print("3 - investigar a gaveta")
-            print("4 - investigar... o quadro do diabo.")
-            print("5 - ver inventário")
-            print("7 - mudar de cômodo")
+            print("2 - investigar a gaveta")
+            print("3 - investigar... o quadro do diabo.")
+            print("4 - ver inventário")
+            print("5 - mudar de cômodo")
             print("6 - voltar ao menu")
             
             print("-" * 30)
 
             i = input("o que deseja investigar? ").strip()
 
-            while i not in ["1", "2", "3", "4", "5", "6", "7"]:
+            while i not in ["1", "2", "3", "4", "5", "6"]:
                 i = input("digite certo, dedo torto. ").strip()
 
-            if i == "7":
-                return 
-
             if i == "6":
+                return sala_atual
+
+            if i == "5":
                 nova_sala = salas.comodos(sala_atual)
                 if nova_sala != sala_atual:
                     return nova_sala
 
-            if i == "5":
+            if i == "4":
                 inventario.mostrar_inventario()
                 
 
@@ -326,41 +286,6 @@ def investigar(sala_atual):
 
             elif i == "2":
                 r = True
-                local = "parede_estudio"
-
-                while r == True:
-                    print("Uma parede com uma pequena fresta em cima.")
-                    time.sleep(0.5)
-
-                    #menu da parede
-
-                    print("1 - voltar")
-                    print("2 - usar item")
-                    print("3 - pegar item")
-                    print("4 - mudar de cômodo")
-                    print("-" * 30)
-
-                    ka = input("o que deseja fazer? ").strip()
-
-                    while ka not in ["1", "2", "3", "4"]:
-                        ka = input("digite certo, dedo torto. ").strip()
-
-                    if ka == "1":
-                        r = False
-
-                    elif ka == "4":
-                        nova_sala = salas.comodos(sala_atual)
-                        if nova_sala != sala_atual:
-                            return nova_sala
-
-                    elif ka == "2":
-                        interacao.interagir(sala_atual, local)
-
-                    elif ka == "3":
-                        inventario.pegar_objeto(sala_atual, local)
-
-            elif i == "3":
-                r = True
                 local = "gaveta"
 
                 while r == True:
@@ -408,7 +333,7 @@ def investigar(sala_atual):
                     elif ka == "3":
                         inventario.pegar_objeto(sala_atual, local)
 
-            elif i == "4":
+            elif i == "3":
                 r = True
                 local = "quadrodiabo"
 
@@ -469,7 +394,7 @@ def investigar(sala_atual):
                 i = input("digite certo, dedo torto. ").strip()
 
             if i == "6":
-                return 
+                return sala_atual
 
             if i == "5":
                 nova_sala = salas.comodos(sala_atual)
@@ -612,7 +537,7 @@ def investigar(sala_atual):
     if sala_atual == 3:
 
         while True:
-            # menu da sala
+            # menu do quarto
             print("1 - investigar cama")
             print("2 - investigar em baixo da cama")
             print("3 - investigar quadro")
@@ -627,7 +552,7 @@ def investigar(sala_atual):
                 i = input("digite certo, dedo torto. ").strip()
 
             if i == "5":
-                return 
+                return sala_atual
 
             if i == "6":
                 nova_sala = salas.comodos(sala_atual)

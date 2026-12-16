@@ -224,50 +224,6 @@ def objets():
             "oculto": False,
         },
 
-        24: {
-            "nome": "glitch",
-            "descricao": "APENAS TESTE O QUE É LOUCURA!",
-            "oculto": True,
-            "coletavel": True,
-            "local": "parede",     #11
-            "sala": None 
-        },
-
-        25: {
-            "nome": "corda",
-            "descricao": "",
-            "oculto": True,
-            "coletavel": True,
-            "local": "sofa",
-            "sala": "sala de estar"
-        },
-
-        26:{
-            "nome": "explosivo",     #11
-            "descricao": "",
-            "oculto": True,
-            "coletavel": True,
-            "local": "parede_estudio",
-            "sala": "estudio"
-            
-        },
-
-        27: {
-            "nome": "objeto sagrado",
-            "descricao": "",
-            "local": None,
-            "sala": None,
-        },
-
-        28: {
-            "nome": "parede_estudio",
-            "descricao": "",
-            "sala": "estudio",
-            "local": "parede_estudio",
-            "oculto": False,
-            "coletavel": False
-        }
-
     }
     return objetos
 

@@ -47,64 +47,73 @@ def mostrar_inventario():
 
 
 def pegar_objeto(sala_atual, local):
-    # lista o que dá para pegar NESSE local da sala e pega o que o jogador escolher
+    # Deixa o jogador pegar quantos objetos quiser desse local, um de cada vez.
     nome_sala = salas.salas[sala_atual]
-    pegaveis = []
+    pegou_algum = False
 
-    for id_objeto in objetos.objetos:
+    while True:
+        # a lista é refeita a cada volta: o que já foi pego some dela
+        pegaveis = []
+
+        for id_objeto in objetos.objetos:
+            objeto = objetos.objetos[id_objeto]
+
+            if objeto["sala"] == nome_sala and objeto["local"] == local:
+                if objeto["coletavel"] == True and objeto_visivel(id_objeto) == True:
+                    pegaveis.append(id_objeto)
+
+        if len(pegaveis) == 0:
+            if pegou_algum == True:
+                print("Não há mais nada para pegar aqui.")
+            else:
+                print("Não há nada para pegar aqui.")
+            return
+
+        print("\nO que deseja pegar?")
+        for id_objeto in pegaveis:
+            print(f"{id_objeto} - {objetos.objetos[id_objeto]['nome']}")
+        print("digite ENTER para parar de pegar item")
+
+        escolha = input("Digite o número do objeto: ").strip()
+
+        if escolha == "":
+            return
+
+        if not escolha.isdigit():
+            print("Digite um número válido.")
+            continue
+
+        id_objeto = int(escolha)
+
+        if id_objeto not in pegaveis:
+            print("Esse objeto não está aqui.")
+            continue
+
         objeto = objetos.objetos[id_objeto]
 
-        if objeto.get("sala") == nome_sala and objeto.get("local") == local:
-            if objeto["coletavel"] == True and objeto_visivel(id_objeto) == True:
-                pegaveis.append(id_objeto)
+        itens.append(id_objeto)
+        objeto["coletavel"] = False
+        pegou_algum = True
+        print(f"Você coletou: {objeto['nome']}!")
 
-    if len(pegaveis) == 0:
-        print("Não há nada para pegar aqui.")
-        return
+        if id_objeto == 21:
+            print("Os óculos mudam tudo... Talvez valha a pena revisitar os lugares que você já investigou.")
 
-    print("\nO que deseja pegar?")
-    for id_objeto in pegaveis:
-        print(f"{id_objeto} - {objetos.objetos[id_objeto]['nome']}")
-    print("0 - Cancelar")
-
-    escolha = input("Digite o número do objeto: ").strip()
-
-    if escolha == "0":
-        return
-
-    if not escolha.isdigit():
-        print("Digite um número válido.")
-        return
-
-    id_objeto = int(escolha)
-
-    if id_objeto not in pegaveis:
-        print("Esse objeto não está aqui.")
-        return
-
-    objeto = objetos.objetos[id_objeto]
-
-    itens.append(id_objeto)
-    objeto["coletavel"] = False
-    print(f"Você coletou: {objeto['nome']}!")
-
-    if id_objeto == 21:
-        print("Os óculos mudam tudo... Talvez valha a pena revisitar os lugares que você já investigou.")
-
-    salvar_inventario()
-    progresso.objeto_progresso(progresso.matriz_progresso, sala_atual)
+        salvar_inventario()
+        progresso.objeto_progresso(progresso.matriz_progresso, sala_atual)
 
 
 def remover_item(id_objeto):
-    # usada pela interação quando o item é gasto
+    
     itens.remove(id_objeto)
     salvar_inventario()
 
 
 def salvar_inventario():
-    # escreve no CSV os ids que o jogador tem agora
+
     with open(invarquivo, "w", newline="", encoding="utf-8") as arqinv:
         escritor = csv.writer(arqinv)
+
         for id_objeto in itens:
             escritor.writerow([id_objeto])
 

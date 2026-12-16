@@ -114,7 +114,6 @@ def ver_finais(finais):
             print("há mais finais a serem desbloqueados...!")
         print("-" * 100)
 
-
 def salvar_finais(finais):
     with open(CAMINHO_FINAIS, "w", newline="", encoding="utf-8") as arquivo:
         escritor = csv.writer(arquivo)
