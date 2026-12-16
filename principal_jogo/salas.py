@@ -16,10 +16,10 @@ def comodos(sala_atual):
         
         acao = input("Escolha para onde deseja ir: ").strip()
 
-        while acao not in ["0", "1", "2", "3", "4"]: #caso não escreva um dos numeros, leva para digitar denovo
+        while acao not in ["0", "1", "2", "3", "4"]: 
             acao = input("Digite a opção certa, dedo torto: ").strip()
         while acao != "0":
-            if int(acao) == sala_atual:
+            if int(acao) % 4 == sala_atual:
                 acao = input("Você já está nessa sala. Digite certo dedo torto: ").strip()
 
                 while acao not in ["0", "1", "2", "3", "4"]:
